@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-23T20:00:02.343621",
+  "exported_at": "2026-12-23T20:15:02.551897",
   "hours": 48,
-  "total": 10783,
+  "total": 10782,
   "ok": 4568,
   "detections": [
-    {
-      "datetime": "2026-12-22T20:09:17",
-      "sci_name": "Cacicus haemorrhous",
-      "com_name": "Cacicus haemorrhous",
-      "name_pt": "Guaxe",
-      "confidence": 0.735,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-22T20:10:53",
       "sci_name": "Strix virgata",
