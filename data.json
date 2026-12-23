@@ -5,33 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-23T18:30:02.018645",
+  "exported_at": "2026-12-23T18:45:02.064851",
   "hours": 48,
-  "total": 10770,
-  "ok": 4503,
+  "total": 10788,
+  "ok": 4523,
   "detections": [
-    {
-      "datetime": "2026-12-22T18:26:29",
-      "sci_name": "Patagioenas cayennensis",
-      "com_name": "Patagioenas cayennensis",
-      "name_pt": "Pomba-galega",
-      "confidence": 0.799,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
-    {
-      "datetime": "2026-12-22T18:32:05",
-      "sci_name": "Ictinia plumbea",
-      "com_name": "Ictinia plumbea",
-      "name_pt": "Sovi",
-      "confidence": 0.42,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-22T18:44:20",
       "sci_name": "Turdus albicollis",
@@ -118478,6 +118456,226 @@
       "azimute": 0.0,
       "azimute_std": 0.0,
       "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:25:00",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.585,
+      "azimute": 0.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:25:18",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.511,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:25:24",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.858,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:25:30",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.653,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:25:30",
+      "sci_name": "Leptopogon amaurocephalus",
+      "com_name": "Leptopogon amaurocephalus",
+      "name_pt": "Cabeçudo",
+      "confidence": 0.692,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:25:36",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.694,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:25:51",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.803,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:25:54",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.666,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:25:57",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.73,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:26:03",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.489,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:26:09",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.518,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:26:12",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.435,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:26:18",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.832,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:26:30",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.732,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:26:33",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.627,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:26:39",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.709,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:26:45",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.519,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:27:06",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.822,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:27:09",
+      "sci_name": "Tolmomyias sulphurescens",
+      "com_name": "Tolmomyias sulphurescens",
+      "name_pt": "Bico-chato-de-orelha-preta",
+      "confidence": 0.419,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T18:27:12",
+      "sci_name": "Leptopogon amaurocephalus",
+      "com_name": "Leptopogon amaurocephalus",
+      "name_pt": "Cabeçudo",
+      "confidence": 0.597,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
       "qualidade": "ok"
     }
   ]
