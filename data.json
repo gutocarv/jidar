@@ -5,33 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-23T20:30:02.095773",
+  "exported_at": "2026-12-23T20:45:02.297524",
   "hours": 48,
-  "total": 10781,
+  "total": 10779,
   "ok": 4568,
   "detections": [
-    {
-      "datetime": "2026-12-22T20:28:08",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.457,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
-    {
-      "datetime": "2026-12-22T20:29:35",
-      "sci_name": "Leptotila rufaxilla",
-      "com_name": "Leptotila rufaxilla",
-      "name_pt": "Juriti-de-testa-branca",
-      "confidence": 0.663,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-22T21:07:05",
       "sci_name": "Nyctibius griseus",
