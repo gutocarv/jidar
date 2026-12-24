@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-23T21:00:02.298412",
+  "exported_at": "2026-12-23T21:15:02.309701",
   "hours": 48,
   "total": 10782,
-  "ok": 4570,
+  "ok": 4571,
   "detections": [
-    {
-      "datetime": "2026-12-22T21:07:05",
-      "sci_name": "Nyctibius griseus",
-      "com_name": "Nyctibius griseus",
-      "name_pt": "Urutau",
-      "confidence": 0.572,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-22T21:52:29",
       "sci_name": "Strix virgata",
@@ -118608,6 +118597,17 @@
       "name_pt": "Bacurau",
       "confidence": 0.478,
       "azimute": 276.7,
+      "azimute_std": 0.7,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T21:05:57",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.626,
+      "azimute": 278.7,
       "azimute_std": 0.7,
       "quadrante": "O",
       "qualidade": "ok"
