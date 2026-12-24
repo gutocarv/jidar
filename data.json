@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-24T01:45:02.393357",
+  "exported_at": "2026-12-24T02:00:03.133802",
   "hours": 48,
   "total": 10815,
-  "ok": 4624,
+  "ok": 4625,
   "detections": [
-    {
-      "datetime": "2026-12-23T01:41:24",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.434,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-23T01:58:33",
       "sci_name": "Strix virgata",
@@ -118971,6 +118960,17 @@
       "name_pt": "Juruva",
       "confidence": 0.507,
       "azimute": 101.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-24T01:51:27",
+      "sci_name": "Nyctibius griseus",
+      "com_name": "Nyctibius griseus",
+      "name_pt": "Urutau",
+      "confidence": 0.458,
+      "azimute": 89.0,
       "azimute_std": 0.0,
       "quadrante": "L",
       "qualidade": "ok"
