@@ -5,33 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-24T02:30:02.224584",
+  "exported_at": "2026-12-24T02:45:02.421234",
   "hours": 48,
-  "total": 10812,
+  "total": 10810,
   "ok": 4625,
   "detections": [
-    {
-      "datetime": "2026-12-23T02:35:30",
-      "sci_name": "Pulsatrix koeniswaldiana",
-      "com_name": "Pulsatrix koeniswaldiana",
-      "name_pt": "Murucututu-de-barriga-amarela",
-      "confidence": 0.601,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
-    {
-      "datetime": "2026-12-23T02:36:06",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.434,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-23T02:55:48",
       "sci_name": "Strix virgata",
