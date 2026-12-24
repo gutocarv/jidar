@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-23T23:30:02.309747",
+  "exported_at": "2026-12-23T23:45:03.032262",
   "hours": 48,
   "total": 10799,
-  "ok": 4597,
+  "ok": 4598,
   "detections": [
-    {
-      "datetime": "2026-12-22T23:31:21",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.711,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-22T23:54:15",
       "sci_name": "Nyctibius griseus",
@@ -118795,6 +118784,17 @@
       "name_pt": "Juruva",
       "confidence": 0.454,
       "azimute": 285.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T23:38:12",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.713,
+      "azimute": 278.0,
       "azimute_std": 0.0,
       "quadrante": "O",
       "qualidade": "ok"
