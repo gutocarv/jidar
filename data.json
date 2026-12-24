@@ -5,44 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-24T04:15:02.260216",
+  "exported_at": "2026-12-24T04:30:01.905452",
   "hours": 48,
-  "total": 10815,
-  "ok": 4636,
+  "total": 10813,
+  "ok": 4637,
   "detections": [
-    {
-      "datetime": "2026-12-23T04:12:57",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.536,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
-    {
-      "datetime": "2026-12-23T04:21:51",
-      "sci_name": "Hydropsalis torquata",
-      "com_name": "Hydropsalis torquata",
-      "name_pt": "Bacurau-tesoura",
-      "confidence": 0.861,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
-    {
-      "datetime": "2026-12-23T04:22:42",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.529,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-23T04:37:18",
       "sci_name": "Herpsilochmus rufimarginatus",
@@ -118973,6 +118940,17 @@
       "azimute": 1.0,
       "azimute_std": 0.0,
       "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-24T04:23:48",
+      "sci_name": "Nyctidromus albicollis",
+      "com_name": "Nyctidromus albicollis",
+      "name_pt": "Bacurau",
+      "confidence": 0.547,
+      "azimute": 166.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
       "qualidade": "ok"
     }
   ]
