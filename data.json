@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-23T23:15:02.340276",
+  "exported_at": "2026-12-23T23:30:02.309747",
   "hours": 48,
-  "total": 10797,
-  "ok": 4594,
+  "total": 10799,
+  "ok": 4597,
   "detections": [
-    {
-      "datetime": "2026-12-22T23:21:03",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.487,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-22T23:31:21",
       "sci_name": "Megascops choliba",
@@ -118775,6 +118764,39 @@
       "azimute": 156.0,
       "azimute_std": 0.0,
       "quadrante": "SE",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T23:23:30",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.571,
+      "azimute": 285.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T23:23:57",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.418,
+      "azimute": 285.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T23:24:12",
+      "sci_name": "Baryphthengus ruficapillus",
+      "com_name": "Baryphthengus ruficapillus",
+      "name_pt": "Juruva",
+      "confidence": 0.454,
+      "azimute": 285.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
       "qualidade": "ok"
     }
   ]
