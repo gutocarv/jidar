@@ -1,280 +1,128 @@
 # jidar
 
-**Mapeamento de territórios acústicos de aves em tempo real**
+**🇧🇷 Português** · [🇬🇧 English](README.en.md) · [🇪🇸 Español](README.es.md)
 
-Sistema que combina detecção de espécies via BirdNET-Pi com localização espacial via ReSpeaker USB 4-Mic Array, plotando em tempo real num mapa orientado da propriedade. Também publica um mapa público via GitHub Pages, atualizado automaticamente a cada 15 minutos.
+**Mapa de territórios acústicos de aves, em tempo real.**
+Um detector de espécies (BirdNET) diz *quem* canta; um microfone de 4 canais (ReSpeaker) diz *de onde*. O jidar cruza as duas coisas e desenha cada canto num mapa polar em volta da casa, orientado ao Norte.
 
-🗺️ **Mapa público:** https://gutocarv.github.io/jidar/
+🗺️ **Mapa ao vivo (estação Serra do Japi, SP):** https://gutocarv.github.io/jidar/
+
+<!-- opcional: coloque aqui uma captura de tela do mapa, ex.: docs/mapa.png -->
 
 ---
+
+## O que ele faz
+
+- Registra a direção de chegada do som (DOA) 1 vez por segundo.
+- Cruza cada detecção de espécie com a direção medida no mesmo instante (janela de ±3 s).
+- Mostra num painel local (rede da casa, tempo real) e publica um mapa público atualizado a cada 15 min, sem servidor: o Pi grava um `data.json` no GitHub e o GitHub Pages serve a página.
+
+**O mapa público** (`index.html`, um único arquivo, sem build):
+
+- filtro de espécies **aditivo** (busca, "mais ativas", grupos taxonômicos);
+- **janela de tempo** arrastável numa linha do tempo, por período ou "mesmo horário, todos os dias";
+- zoom e pan (roda, arrastar, pinça no celular), barra de escala;
+- cores por grupo taxonômico; painel lateral com foto (Wikipedia).
 
 ## Como funciona
 
 ```
-BirdNET-Pi → birds.db
-doa_logger.py → doa_log.csv        (azimute contínuo)
-correlate.py (cron 5min) → detections_com_azimute.csv
-export_json.py (cron 15min) → GitHub Pages (data.json)
-dashboard_server.py → WebSocket → dashboard.html (rede local)
+detector (BirdSuite / BirdNET-Pi) → birds.db ──┐
+ReSpeaker → doa_logger.py → doa_log.csv ───────┤
+                                               ▼
+                       correlate.py (cron 5 min) → detections_com_azimute.csv
+                                               │
+              ┌────────────────────────────────┴───────────────┐
+              ▼                                                ▼
+ dashboard_server.py (WebSocket) → dashboard.html      export_json.py (cron 15 min)
+        painel local, tempo real                        → data.json no GitHub → Pages → index.html
 ```
 
-O `correlate.py` cruza as detecções de espécie com as leituras de azimute por janela de timestamp (±3s), aplica o offset de calibração do ReSpeaker e gera um CSV com espécie + azimute + quadrante + qualidade. O dashboard local recebe via WebSocket em tempo real; o mapa público é atualizado a cada 15 minutos via GitHub API.
+O `rotation_offset` (calibração do Norte) é aplicado **uma única vez**, no `correlate.py`; o log bruto do microfone nunca é alterado.
 
----
+## Requisitos
 
-## Requisitos de hardware
+- Raspberry Pi 4 ou 5 (**cooler ativo**: sem ele chegou a 82 °C e perdeu a rede), Raspberry Pi OS com Python 3.11+.
+- Um detector que grave num `birds.db` SQLite: BirdSuite ou BirdNET-Pi.
+- [ReSpeaker USB 4-Mic Array](https://wiki.seeedstudio.com/ReSpeaker-USB-Mic-Array/) (USB `2886:0018`).
+- Uma conta no GitHub (para o mapa público; opcional).
 
-- Raspberry Pi 4 ou 5 (recomendado com cooler ativo — o BirdNET-Pi sozinho já opera próximo ao limite térmico)
-- BirdNET-Pi instalado e rodando
-- ReSpeaker USB 4-Mic Array
-- Rede local (WiFi ou RJ45)
-
----
-
-## Instalação
-
-### 1. Clone o repositório do ReSpeaker
+## Instalação (Pi)
 
 ```bash
-cd ~
-git clone https://github.com/respeaker/usb_4_mic_array.git
-cd usb_4_mic_array
+git clone https://github.com/SEU_USUARIO/jidar.git
+cd jidar/station
+bash install.sh          # como usuário normal, SEM sudo na frente
 ```
 
-### 2. Corrija compatibilidade com Python 3.11+
+Sem git no Pi: `bash tools/make-kit.sh` no seu computador gera `jidar-kit.tar.gz`; copie com `scp`, `tar xzf` e rode `install.sh` dentro da pasta.
 
-```bash
-nano tuning.py
-```
+O instalador é idempotente: instala dependências, o driver do ReSpeaker (com o ajuste para Python 3.11+), a regra udev, o modo WAL do banco, três serviços systemd (`jidar-doa`, `jidar-server`, `jidar-web`) e dois crons. Nunca sobrescreve um `config.json` existente.
 
-Linha ~109 — troca:
-```python
-response = struct.unpack(b'ii', response.tostring())
-```
-Por:
-```python
-response = struct.unpack(b'ii', response.tobytes())
-```
+Se o seu banco não estiver em `~/BirdSuite/config/data/birds.db`, rode com `BIRDNET_DB=/caminho/birds.db bash install.sh` e ajuste `db_path` no `config.json`.
 
-### 3. Instale as dependências
+### 1. Calibrar o Norte
 
-```bash
-pip install pyusb websockets --break-system-packages
-```
+O ReSpeaker não sabe onde é o Norte; você diz a ele uma vez.
 
-### 4. Configure a permissão USB do ReSpeaker
+1. Ponha uma caixa de som tocando um canto conhecido **ao Sul** do microfone, em linha reta, volume alto, sem outras fontes fortes.
+2. Rode `python3 correlate.py` e leia o azimute atribuído àquelas detecções:
+   `awk -F, '$1 ~ /HH:MM/ && $4 == "NOME" {print $1, $6}' detections_com_azimute.csv`
+3. `rotation_offset = 180 − azimute_lido`. Coloque em `config.json` e rode `correlate.py` de novo: deve sair ~180°.
+4. Confira ao Leste (deve sair ~90°). Se mexer ou girar o microfone, refaça.
 
-```bash
-sudo nano /etc/udev/rules.d/99-respeaker.rules
-```
+### 2. Publicar o mapa (opcional)
 
-Adicione:
-```
-SUBSYSTEM=="usb", ATTRS{idVendor}=="2886", ATTRS{idProduct}=="0018", MODE="0666"
-```
+1. Faça um *fork* deste repositório e ative **Settings → Pages → Deploy from branch → main / (root)**.
+2. Crie um token *fine-grained*: só o seu repositório, **Contents: Read and write** + Metadata: Read-only.
+3. No Pi: `nano ~/usb_4_mic_array/config.json` e preencha `github.token` e `github.repo` (`seu_usuario/jidar`). **Cole o token só aí**: nunca em chat, e-mail ou commit.
+4. Rode `bash install.sh` de novo: ele agenda a exportação (`export_json.py`, a cada 15 min).
+5. Em ~2 min o mapa aparece em `https://SEU_USUARIO.github.io/jidar/`.
 
-```bash
-sudo udevadm control --reload-rules
-sudo udevadm trigger
-# desconecte e reconecte o cabo USB do ReSpeaker
-```
+> ⚠️ **Privacidade.** O `data.json` publicado contém espécies, horários e direções, e as dimensões da casa; **não** contém coordenadas. Mesmo assim, o conjunto de detecções revela rotinas e o lugar onde a estação está. Decida se isso pode ser público.
 
-### 5. Ative WAL no banco do BirdNET-Pi
+## Estrutura do repositório
 
-Evita conflito de lock entre o BirdNET-Pi (escrita) e o correlate.py (leitura):
+| Caminho | Conteúdo |
+|---|---|
+| `index.html` | Mapa público (página única, lê `data.json`). |
+| `data.json` | Gerado pela estação. **Não edite.** |
+| `station/` | Tudo que roda no Pi: `install.sh`, `doa_logger.py`, `correlate.py`, `dashboard_server.py`, `dashboard.html`, `export_json.py`, `config.example.json`. |
+| `docs/` | Notas de campo (problemas reais e soluções), PT e EN. |
+| `tools/make-kit.sh` | Empacota `station/` em `jidar-kit.tar.gz`. |
 
-```bash
-sqlite3 ~/BirdNET-Pi/scripts/birds.db "PRAGMA journal_mode=WAL;"
-```
-
-### 6. Copie os arquivos jidar
-
-Copie para `~/usb_4_mic_array/`:
-- `config.json`
-- `doa_logger.py`
-- `dashboard_server.py`
-- `dashboard.html`
-- `correlate.py`
-- `export_json.py`
-
-### 7. Configure o config.json
-
-```bash
-nano ~/usb_4_mic_array/config.json
-```
-
-Campos obrigatórios a ajustar:
+## Formato do `data.json`
 
 ```json
 {
-  "station_name": "Nome da sua estação",
-  "house": {
-    "width_m": 12,
-    "height_m": 9
-  },
-  "respeaker": {
-    "enabled": true,
-    "rotation_offset": 0
-  },
-  "birdnetpi": {
-    "db_path": "/home/guto/BirdNET-Pi/scripts/birds.db",
-    "labels_pt": "/home/guto/BirdNET-Pi/model/l18n/labels_pt.json"
-  },
-  "correlation": {
-    "min_voice_fraction": 0.0
-  },
-  "github": {
-    "token": "SEU_TOKEN_AQUI",
-    "repo": "seu-usuario/jidar",
-    "export_hours": 48
-  }
+  "station": "nome", "house": {"width_m": 12, "height_m": 9, "axis": "NS"},
+  "exported_at": "2026-12-24T07:30:02", "hours": 48, "total": 10849, "ok": 7827,
+  "detections": [{
+    "datetime": "2026-12-24 07:12:41", "sci_name": "Pitangus sulphuratus",
+    "name_pt": "Bem-te-vi", "confidence": 0.91,
+    "azimute": 180.2, "azimute_std": 1.4, "quadrante": "S", "qualidade": "ok"
+  }]
 }
 ```
 
-**Nota:** Se o VAD (`is_voice`) do ReSpeaker não disparar na sua instalação (sempre retorna 0), defina `min_voice_fraction: 0.0`.
+`qualidade`: `ok`, `azimute_disperso`, `baixa_atividade` ou `sem_dados`. O mapa desenha só `ok`.
 
-### 8. Calibração do offset de rotação
+## Limitações conhecidas
 
-Com o sistema rodando, faça barulho exatamente ao Sul da casa (180°) e observe o azimute reportado. Calcule:
+- Direção, não posição: um ponto é "veio dessa direção", não "estava a X metros". A distância exige duas ou mais estações.
+- Reflexões em paredes enviesam o azimute dentro de casa; o ideal é o microfone ao ar livre.
+- O offset vale só para a posição e orientação em que foi calibrado.
 
-```
-offset = 180 - azimute_reportado
-```
+Mais detalhes e o histórico de problemas em [`docs/NOTAS_DE_CAMPO.md`](docs/NOTAS_DE_CAMPO.md).
 
-Exemplo: reportou 304° → offset = 180 - 304 = -124
+## Roteiro
 
-Ajuste `rotation_offset` no `config.json`.
+Microfone externo (extensão USB ativa de 4 m, caixa IP67) · segundo ReSpeaker para altitude · várias estações num mesmo mapa · mapa de calor angular.
 
-### 9. Configure os serviços systemd
+## Créditos
 
-```bash
-sudo nano /etc/systemd/system/jidar-doa.service
-```
+[BirdNET](https://birdnet.cornell.edu/) (Cornell Lab of Ornithology / TU Chemnitz) · BirdNET-Pi · BirdSuite · [Seeed/ReSpeaker `usb_4_mic_array`](https://github.com/respeaker/usb_4_mic_array) (driver DOA) · miniaturas da Wikipedia.
 
-```ini
-[Unit]
-Description=jidar DOA logger
-After=network.target sound.target
+## Licença
 
-[Service]
-Type=simple
-User=guto
-WorkingDirectory=/home/guto/usb_4_mic_array
-ExecStart=/usr/bin/python3 /home/guto/usb_4_mic_array/doa_logger.py
-Restart=on-failure
-RestartSec=10
-
-[Install]
-WantedBy=multi-user.target
-```
-
-```bash
-sudo nano /etc/systemd/system/jidar-server.service
-```
-
-```ini
-[Unit]
-Description=jidar dashboard WebSocket server
-After=network.target jidar-doa.service
-
-[Service]
-Type=simple
-User=guto
-WorkingDirectory=/home/guto/usb_4_mic_array
-ExecStart=/usr/bin/python3 /home/guto/usb_4_mic_array/dashboard_server.py
-Restart=on-failure
-RestartSec=5
-
-[Install]
-WantedBy=multi-user.target
-```
-
-```bash
-sudo nano /etc/systemd/system/jidar-web.service
-```
-
-```ini
-[Unit]
-Description=jidar HTTP server
-After=network.target jidar-server.service
-
-[Service]
-Type=simple
-User=guto
-WorkingDirectory=/home/guto/usb_4_mic_array
-ExecStart=/usr/bin/python3 -m http.server 8181
-Restart=on-failure
-RestartSec=5
-
-[Install]
-WantedBy=multi-user.target
-```
-
-```bash
-sudo systemctl daemon-reload
-sudo systemctl enable jidar-doa jidar-server jidar-web
-sudo systemctl start jidar-doa jidar-server jidar-web
-sudo systemctl status jidar-doa jidar-server jidar-web
-```
-
-### 10. Configure o cron
-
-```bash
-crontab -e
-```
-
-```
-*/5 * * * * cd /home/guto/usb_4_mic_array && python3 correlate.py
-*/15 * * * * cd /home/guto/usb_4_mic_array && nice -n 19 python3 export_json.py
-```
-
-### 11. Ative o GitHub Pages
-
-No repositório GitHub: Settings → Pages → Source: `main` branch, pasta `/ (root)`.
-
-O mapa público fica em: `https://seu-usuario.github.io/jidar/`
-
----
-
-## Acesso ao dashboard local
-
-```
-http://<ip-do-pi>:8181/dashboard.html
-```
-
----
-
-## Arquivos do projeto
-
-| Arquivo | Função |
-|---|---|
-| `config.json` | Configuração da estação |
-| `doa_logger.py` | Grava azimute em CSV contínuo |
-| `correlate.py` | Cruza birds.db + doa_log.csv, aplica offset, gera CSV |
-| `dashboard_server.py` | Backend WebSocket, serve detecções em tempo real |
-| `dashboard.html` | Dashboard local com mapa ao vivo |
-| `export_json.py` | Exporta CSV para GitHub Pages via API |
-| `index.html` | Mapa público (GitHub Pages) |
-| `doa_log.csv` | Gerado automaticamente pelo doa_logger |
-| `detections_com_azimute.csv` | Gerado automaticamente pelo correlate |
-
----
-
-## Notas de instalação em campo
-
-- **Temperatura:** O BirdNET-Pi sozinho opera o Pi4 próximo a 80°C. Use cooler ativo obrigatoriamente. Com cooler, temperatura cai para 44-47°C.
-- **Porta HTTP:** O BirdNET-Pi usa a porta 8080 (gotty). Use 8181 para o jidar-web.
-- **Conflito SQLite:** Aplique o WAL (passo 5) para evitar "Database busy" no BirdNET-Pi.
-- **IP fixo:** Configure IP estático no Pi para evitar perda de acesso após queda de DHCP do roteador.
-- **ReSpeaker distante do cooler:** Instale o ReSpeaker fisicamente separado do Pi/cooler para evitar contaminação do DOA pelo ruído do ventilador.
-- **VAD zero:** Em algumas instalações o `is_voice` do ReSpeaker retorna sempre 0. Defina `min_voice_fraction: 0.0` no config.
-
----
-
-## Roadmap
-
-- [ ] IP estático no Pi
-- [ ] Instalação externa do ReSpeaker (cabo USB 4m, encapsulamento IP67)
-- [ ] Calibração com Norte geográfico real
-- [ ] Segundo ReSpeaker para estimativa de altitude (triangulação 3D)
-- [ ] Integração multi-estação com casamento de dados por timestamp
+MIT. Veja [`LICENSE`](LICENSE). Projeto de **Guto Carvalho**, Serra do Japi, SP.

@@ -1,0 +1,21 @@
+{
+  "station_name": "Minha estacao",
+  "house": { "width_m": 12, "height_m": 9, "axis": "NS" },
+  "respeaker": {
+    "enabled": true,
+    "vendor_id": "0x2886",
+    "product_id": "0x0018",
+    "rotation_offset": 0
+  },
+  "birdnetpi": {
+    "db_path": "__HOME__/BirdSuite/config/data/birds.db",
+    "labels_pt": "__HOME__/BirdSuite/model/l18n/labels_pt_BR.json"
+  },
+  "paths": {
+    "doa_log": "./doa_log.csv",
+    "detections_csv": "./detections_com_azimute.csv"
+  },
+  "server": { "ws_port": 8765, "http_port": 8181 },
+  "correlation": { "window_seconds": 6, "min_voice_fraction": 0.0, "history_hours": 24 },
+  "github": { "token": "SEU_TOKEN_AQUI", "repo": "SEU_USUARIO/jidar", "export_hours": 48 }
+}

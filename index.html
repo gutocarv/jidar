@@ -63,12 +63,33 @@ header a{font-size:11px;color:var(--mut);text-decoration:none;opacity:.6}
  body{grid-template-columns:1fr;grid-template-rows:44px 58vh 260px auto;grid-template-areas:"hd" "map" "side" "tl";height:auto;min-height:100vh}
  #tl{min-height:190px}
 }
+
+#about-btn{font-size:11px;color:var(--acc);background:none;border:.5px solid rgba(93,202,165,.4);border-radius:10px;padding:2px 9px;cursor:pointer}
+#about-btn:hover{background:rgba(93,202,165,.12)}
+#about{position:fixed;inset:0;z-index:200;background:rgba(5,5,4,.78);display:none;align-items:center;justify-content:center;padding:14px}
+#about.on{display:flex}
+#about-card{background:#12120f;border:.5px solid rgba(255,255,255,.16);border-radius:12px;max-width:600px;width:100%;max-height:92vh;overflow:auto;padding:22px 24px;line-height:1.55;font-size:14px;color:#d9d7cf}
+#about-card h2{font-size:21px;font-weight:500;color:#9fe1cb;margin-bottom:2px}
+#about-card .sub{color:var(--mut);font-size:13px;margin-bottom:14px}
+#about-card h3{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:500;margin:16px 0 5px}
+#about-card p{margin-bottom:8px}
+#about-card ul{margin:0 0 8px 18px}
+#about-card li{margin-bottom:3px}
+#about-card a{color:#9fe1cb}
+#about-card .tech{font-size:13px;color:#b9b7af}
+#about-card .warn{font-size:12.5px;color:#a8a69e;border-left:2px solid #5a5a52;padding-left:10px;margin-top:10px}
+#about-row{display:flex;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap;position:sticky;bottom:-22px;background:#12120f;padding:10px 0 4px;border-top:.5px solid rgba(255,255,255,.08)}
+#about-go{background:#1d3f33;border:.5px solid #5dcaa5;color:#d8f5ea;border-radius:7px;padding:7px 16px;font-size:13px;cursor:pointer}
+#about-lang{margin-left:auto;display:flex;gap:4px}
+#about-lang button{font-size:11px;padding:2px 8px;background:transparent;border:.5px solid rgba(255,255,255,.2);color:var(--mut);border-radius:5px;cursor:pointer}
+#about-lang button.on{color:var(--txt);border-color:#5dcaa5}
 </style>
 </head>
 <body>
 <header>
   <h1 id="station-name">jidar</h1>
   <div id="updated">carregando...</div>
+  <button id="about-btn" title="o que é isto? / what is this?">? sobre</button>
   <a href="https://github.com/gutocarv/jidar" target="_blank" rel="noopener" title="repositório">⌥ github</a>
   <div id="stats"></div>
 </header>
@@ -765,6 +786,87 @@ async function loadData(){
 
 window.addEventListener('resize',()=>{resize();resizeTl()});
 resize();resizeTl();loop();loadData();
+</script>
+
+<div id="about" role="dialog" aria-modal="true" aria-labelledby="ab-title">
+ <div id="about-card">
+  <div lang="pt" class="ab-l" data-l="pt">
+   <h2 id="ab-title">Jidar</h2>
+   <div class="sub">Uma visualização espacial das vozes dos passarinhos do Japi</div>
+   <p>Na Serra do Japi, um microfone de quatro cápsulas (um <em>array</em>) escuta o dia inteiro. Ele capta o canto das aves e, ao mesmo tempo, descobre <b>de que direção</b> cada canto veio. O mapa junta as duas coisas e mostra onde os bichos estão cantando em volta da casa.</p>
+   <h3>Como ler o mapa</h3>
+   <ul>
+    <li>No centro está a planta da casa, com o <b>Norte para cima</b>.</li>
+    <li>Cada <b>ponto é um canto</b>, colocado na direção de onde o som chegou. A cor indica o grupo de aves.</li>
+    <li>Passe o mouse (ou toque) num ponto para ver a espécie, a hora e a confiança da identificação.</li>
+    <li><b>Só a direção conta.</b> A distância até o centro não é distância real: os pontos são espalhados um pouco só para não se sobreporem.</li>
+    <li>No painel de espécies, escolha quantas quiser ao mesmo tempo. Na linha do tempo, embaixo, arraste a janela para escolher o período, por exemplo duas horas a partir das 16h. Zoom: roda do mouse ou pinça.</li>
+   </ul>
+   <h3>Como funciona, em poucas palavras</h3>
+   <p class="tech">Os quatro microfones ficam a poucos centímetros uns dos outros, então o som chega a cada um com uma diferença minúscula de tempo. A partir dela, o aparelho calcula o ângulo da fonte (<em>direction of arrival</em>), uma vez por segundo. Em paralelo, um programa de inteligência artificial (BirdNET) identifica a espécie pelo som. Cada identificação é casada com o ângulo medido no mesmo instante. Tudo roda num Raspberry Pi, e o mapa é atualizado a cada 15 minutos.</p>
+   <p class="warn">Experimento em andamento: o microfone ainda está dentro de casa e a calibração do Norte é provisória, então as direções podem ter erro, sobretudo por reflexões nas paredes. O sistema indica a direção, não a posição exata nem a distância da ave.</p>
+   <p style="margin-top:10px">Código aberto e instruções para montar o seu: <a href="https://github.com/gutocarv/jidar" target="_blank" rel="noopener">github.com/gutocarv/jidar</a></p>
+  </div>
+  <div lang="en" class="ab-l" data-l="en" style="display:none">
+   <h2>Jidar</h2>
+   <div class="sub">A spatial visualization of the bird voices of Serra do Japi, Brazil</div>
+   <p>In the Serra do Japi, a four-capsule microphone (an <em>array</em>) listens all day. It picks up bird song and, at the same time, works out <b>which direction</b> each song came from. The map joins both and shows where the birds are singing around the house.</p>
+   <h3>How to read the map</h3>
+   <ul>
+    <li>The house plan sits in the centre, with <b>North up</b>.</li>
+    <li>Each <b>dot is one song</b>, placed in the direction the sound arrived from. Colour shows the bird group.</li>
+    <li>Hover (or tap) a dot to see the species, time and identification confidence.</li>
+    <li><b>Only direction matters.</b> Distance from the centre is not real distance: dots are spread slightly just to avoid overlap.</li>
+    <li>In the species panel, pick as many as you like at once. On the timeline below, drag the window to choose a period, e.g. two hours from 4 pm. Zoom: mouse wheel or pinch.</li>
+   </ul>
+   <h3>How it works, briefly</h3>
+   <p class="tech">The four microphones sit a few centimetres apart, so sound reaches each one with a tiny time difference. From it the device computes the angle of the source (<em>direction of arrival</em>), once per second. Meanwhile an AI program (BirdNET) identifies the species from the sound. Each identification is matched with the angle measured at the same moment. Everything runs on a Raspberry Pi and the map refreshes every 15 minutes.</p>
+   <p class="warn">Work in progress: the microphone is still indoors and the North calibration is provisional, so directions may be off, mostly from wall reflections. The system gives direction, not the exact position or distance of the bird.</p>
+   <p style="margin-top:10px">Open source, with instructions to build your own: <a href="https://github.com/gutocarv/jidar" target="_blank" rel="noopener">github.com/gutocarv/jidar</a></p>
+  </div>
+  <div lang="es" class="ab-l" data-l="es" style="display:none">
+   <h2>Jidar</h2>
+   <div class="sub">Una visualización espacial de las voces de los pájaros de la Serra do Japi, Brasil</div>
+   <p>En la Serra do Japi, un micrófono de cuatro cápsulas (un <em>array</em>) escucha todo el día. Capta el canto de las aves y, al mismo tiempo, descubre <b>de qué dirección</b> vino cada canto. El mapa une ambas cosas y muestra dónde están cantando los pájaros alrededor de la casa.</p>
+   <h3>Cómo leer el mapa</h3>
+   <ul>
+    <li>En el centro está el plano de la casa, con el <b>Norte arriba</b>.</li>
+    <li>Cada <b>punto es un canto</b>, ubicado en la dirección de donde llegó el sonido. El color indica el grupo de aves.</li>
+    <li>Pasa el cursor (o toca) un punto para ver la especie, la hora y la confianza de la identificación.</li>
+    <li><b>Solo cuenta la dirección.</b> La distancia al centro no es distancia real: los puntos se dispersan un poco solo para que no se superpongan.</li>
+    <li>En el panel de especies, elige las que quieras a la vez. En la línea de tiempo, abajo, arrastra la ventana para elegir el período, por ejemplo dos horas desde las 16 h. Zoom: rueda del ratón o pellizco.</li>
+   </ul>
+   <h3>Cómo funciona, en pocas palabras</h3>
+   <p class="tech">Los cuatro micrófonos están a pocos centímetros uno de otro, así que el sonido llega a cada uno con una diferencia mínima de tiempo. Con ella, el aparato calcula el ángulo de la fuente (<em>direction of arrival</em>), una vez por segundo. En paralelo, un programa de inteligencia artificial (BirdNET) identifica la especie por el sonido. Cada identificación se une al ángulo medido en el mismo instante. Todo corre en una Raspberry Pi y el mapa se actualiza cada 15 minutos.</p>
+   <p class="warn">Experimento en curso: el micrófono aún está dentro de la casa y la calibración del Norte es provisional, así que las direcciones pueden tener error, sobre todo por reflejos en las paredes. El sistema indica la dirección, no la posición exacta ni la distancia del ave.</p>
+   <p style="margin-top:10px">Código abierto e instrucciones para armar el tuyo: <a href="https://github.com/gutocarv/jidar" target="_blank" rel="noopener">github.com/gutocarv/jidar</a></p>
+  </div>
+  <div id="about-row">
+   <button id="about-go">ver o mapa</button>
+   <div id="about-lang"><button data-l="pt" class="on">PT</button><button data-l="en">EN</button><button data-l="es">ES</button></div>
+  </div>
+ </div>
+</div>
+
+<script>
+(function(){
+  const box=document.getElementById('about'),go=document.getElementById('about-go');
+  function setLang(l){
+    document.querySelectorAll('.ab-l').forEach(e=>e.style.display=e.dataset.l===l?'':'none');
+    document.querySelectorAll('#about-lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+    go.textContent={en:'see the map',es:'ver el mapa'}[l]||'ver o mapa';
+  }
+  function open(){box.classList.add('on')}
+  function close(){box.classList.remove('on');try{localStorage.setItem('jidar_about_seen','1')}catch(e){}}
+  const nl=(navigator.language||'pt').toLowerCase();setLang(nl.startsWith('pt')?'pt':nl.startsWith('es')?'es':'en');
+  document.querySelectorAll('#about-lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+  document.getElementById('about-btn').addEventListener('click',open);
+  go.addEventListener('click',close);
+  box.addEventListener('click',e=>{if(e.target===box)close()});
+  addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+  let seen=false;try{seen=!!localStorage.getItem('jidar_about_seen')}catch(e){}
+  if(!seen||location.hash==='#sobre')open();
+})();
 </script>
 </body>
 </html>
