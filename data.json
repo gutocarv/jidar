@@ -5,44 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-23T22:30:02.214259",
+  "exported_at": "2026-12-23T22:45:02.249398",
   "hours": 48,
   "total": 10790,
-  "ok": 4583,
+  "ok": 4586,
   "detections": [
-    {
-      "datetime": "2026-12-22T22:29:53",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.643,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
-    {
-      "datetime": "2026-12-22T22:37:05",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.701,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
-    {
-      "datetime": "2026-12-22T22:37:47",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.51,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-22T22:56:56",
       "sci_name": "Strix virgata",
@@ -118697,6 +118664,39 @@
       "confidence": 0.754,
       "azimute": 271.0,
       "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T22:26:36",
+      "sci_name": "Nyctibius griseus",
+      "com_name": "Nyctibius griseus",
+      "name_pt": "Urutau",
+      "confidence": 0.693,
+      "azimute": 278.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T22:27:39",
+      "sci_name": "Nyctibius griseus",
+      "com_name": "Nyctibius griseus",
+      "name_pt": "Urutau",
+      "confidence": 0.739,
+      "azimute": 284.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T22:29:18",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.445,
+      "azimute": 279.3,
+      "azimute_std": 0.7,
       "quadrante": "O",
       "qualidade": "ok"
     }
