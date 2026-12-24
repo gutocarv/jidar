@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-24T03:15:01.758836",
+  "exported_at": "2026-12-24T03:30:02.296695",
   "hours": 48,
-  "total": 10806,
-  "ok": 4625,
+  "total": 10807,
+  "ok": 4626,
   "detections": [
     {
       "datetime": "2026-12-23T03:50:24",
@@ -118872,6 +118872,17 @@
       "name_pt": "Urutau",
       "confidence": 0.458,
       "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-24T03:12:09",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.493,
+      "azimute": 88.0,
       "azimute_std": 0.0,
       "quadrante": "L",
       "qualidade": "ok"
