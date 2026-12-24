@@ -94,6 +94,8 @@ El ReSpeaker no sabe dónde está el Norte; se lo dices una vez.
 
 Igual que en [`README.en.md`](README.en.md#datajson-format). Los nombres de los campos están en portugués por razones históricas (`azimute`, `qualidade`, `quadrante`). `qualidade`: `ok`, `azimute_disperso`, `baixa_atividade` o `sem_dados`; el mapa dibuja solo `ok`.
 
+`house`: por herencia de nombres, `width_m` es la dimensión en el eje **Norte–Sur** y `height_m` en el eje **Este–Oeste** (hoy 12 y 9).
+
 ## Limitaciones conocidas
 
 - Dirección, no posición: un punto significa "vino de esa dirección", no "estaba a X metros". La distancia exige dos o más estaciones.

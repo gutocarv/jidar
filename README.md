@@ -107,6 +107,8 @@ O ReSpeaker não sabe onde é o Norte; você diz a ele uma vez.
 
 `qualidade`: `ok`, `azimute_disperso`, `baixa_atividade` ou `sem_dados`. O mapa desenha só `ok`.
 
+`house`: por herança de nomes, `width_m` é a dimensão no eixo **Norte–Sul** e `height_m` no eixo **Leste–Oeste** (hoje 12 e 9).
+
 ## Limitações conhecidas
 
 - Direção, não posição: um ponto é "veio dessa direção", não "estava a X metros". A distância exige duas ou mais estações.

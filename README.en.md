@@ -107,6 +107,8 @@ The ReSpeaker doesn't know where North is; you tell it once.
 
 `qualidade` (quality): `ok`, `azimute_disperso` (scattered azimuth), `baixa_atividade` (low activity) or `sem_dados` (no data). The map draws only `ok`. Field names are in Portuguese for historical reasons.
 
+`house`: for historical reasons `width_m` is the **North–South** dimension and `height_m` the **East–West** one (currently 12 and 9).
+
 ## Known limitations
 
 - Direction, not position: a dot means "it came from that direction", not "it was X metres away". Distance needs two or more stations.
