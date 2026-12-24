@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-23T23:00:02.681785",
+  "exported_at": "2026-12-23T23:15:02.340276",
   "hours": 48,
-  "total": 10794,
-  "ok": 4590,
+  "total": 10797,
+  "ok": 4594,
   "detections": [
-    {
-      "datetime": "2026-12-22T22:56:56",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.664,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-22T23:21:03",
       "sci_name": "Strix virgata",
@@ -118742,6 +118731,50 @@
       "azimute": 163.0,
       "azimute_std": 0.0,
       "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T22:57:12",
+      "sci_name": "Micrastur semitorquatus",
+      "com_name": "Micrastur semitorquatus",
+      "name_pt": "Falcão-relógio",
+      "confidence": 0.557,
+      "azimute": 277.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T22:57:27",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.858,
+      "azimute": 277.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T22:58:21",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.434,
+      "azimute": 277.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-23T23:04:18",
+      "sci_name": "Nyctidromus albicollis",
+      "com_name": "Nyctidromus albicollis",
+      "name_pt": "Bacurau",
+      "confidence": 0.434,
+      "azimute": 156.0,
+      "azimute_std": 0.0,
+      "quadrante": "SE",
       "qualidade": "ok"
     }
   ]
