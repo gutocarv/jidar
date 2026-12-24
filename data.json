@@ -5,110 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-24T19:00:02.113191",
+  "exported_at": "2026-12-24T19:15:02.083755",
   "hours": 48,
-  "total": 10616,
-  "ok": 10334,
+  "total": 10613,
+  "ok": 10329,
   "detections": [
-    {
-      "datetime": "2026-12-23T18:57:42",
-      "sci_name": "Turdus rufiventris",
-      "com_name": "Turdus rufiventris",
-      "name_pt": "Sabiá-laranjeira",
-      "confidence": 0.413,
-      "azimute": 60.7,
-      "azimute_std": 16.7,
-      "quadrante": "NE",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-23T18:57:45",
-      "sci_name": "Turdus rufiventris",
-      "com_name": "Turdus rufiventris",
-      "name_pt": "Sabiá-laranjeira",
-      "confidence": 0.424,
-      "azimute": 73.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-23T19:04:00",
-      "sci_name": "Turdus rufiventris",
-      "com_name": "Turdus rufiventris",
-      "name_pt": "Sabiá-laranjeira",
-      "confidence": 0.527,
-      "azimute": 179.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-23T19:04:36",
-      "sci_name": "Taraba major",
-      "com_name": "Taraba major",
-      "name_pt": "Choró-boi",
-      "confidence": 0.411,
-      "azimute": 88.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-23T19:05:30",
-      "sci_name": "Turdus leucomelas",
-      "com_name": "Turdus leucomelas",
-      "name_pt": "Sabiá-barranco",
-      "confidence": 0.466,
-      "azimute": 20.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-23T19:06:18",
-      "sci_name": "Turdus leucomelas",
-      "com_name": "Turdus leucomelas",
-      "name_pt": "Sabiá-barranco",
-      "confidence": 0.43,
-      "azimute": 345.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-23T19:07:27",
-      "sci_name": "Myiarchus swainsoni",
-      "com_name": "Myiarchus swainsoni",
-      "name_pt": "Irré",
-      "confidence": 0.441,
-      "azimute": 273.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-23T19:07:36",
-      "sci_name": "Myiarchus swainsoni",
-      "com_name": "Myiarchus swainsoni",
-      "name_pt": "Irré",
-      "confidence": 0.603,
-      "azimute": 273.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-23T19:09:09",
-      "sci_name": "Myiarchus swainsoni",
-      "com_name": "Myiarchus swainsoni",
-      "name_pt": "Irré",
-      "confidence": 0.511,
-      "azimute": 273.0,
-      "azimute_std": 1.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-23T19:10:21",
       "sci_name": "Myiarchus swainsoni",
@@ -116784,6 +116685,72 @@
       "azimute": 250.3,
       "azimute_std": 0.9,
       "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-24T19:00:48",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.702,
+      "azimute": 323.5,
+      "azimute_std": 85.2,
+      "quadrante": "NO",
+      "qualidade": "azimute_disperso"
+    },
+    {
+      "datetime": "2026-12-24T19:00:54",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.552,
+      "azimute": 7.7,
+      "azimute_std": 1.1,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-24T19:01:09",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.78,
+      "azimute": 307.1,
+      "azimute_std": 67.2,
+      "quadrante": "NO",
+      "qualidade": "azimute_disperso"
+    },
+    {
+      "datetime": "2026-12-24T19:01:12",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.745,
+      "azimute": 247.5,
+      "azimute_std": 0.8,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-24T19:01:15",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.464,
+      "azimute": 248.8,
+      "azimute_std": 1.7,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-24T19:03:36",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.896,
+      "azimute": 44.7,
+      "azimute_std": 18.5,
+      "quadrante": "NE",
       "qualidade": "ok"
     }
   ]
