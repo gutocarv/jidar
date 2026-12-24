@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-23T23:45:03.032262",
+  "exported_at": "2026-12-24T00:00:02.442167",
   "hours": 48,
-  "total": 10799,
+  "total": 10798,
   "ok": 4598,
   "detections": [
-    {
-      "datetime": "2026-12-22T23:54:15",
-      "sci_name": "Nyctibius griseus",
-      "com_name": "Nyctibius griseus",
-      "name_pt": "Urutau",
-      "confidence": 0.506,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-23T00:01:27",
       "sci_name": "Strix virgata",
