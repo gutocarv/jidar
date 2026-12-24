@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-24T04:00:02.405933",
+  "exported_at": "2026-12-24T04:15:02.260216",
   "hours": 48,
   "total": 10815,
-  "ok": 4635,
+  "ok": 4636,
   "detections": [
-    {
-      "datetime": "2026-12-23T03:55:39",
-      "sci_name": "Basileuterus culicivorus",
-      "com_name": "Basileuterus culicivorus",
-      "name_pt": "Pula-pula",
-      "confidence": 0.42,
-      "azimute": null,
-      "azimute_std": null,
-      "quadrante": "?",
-      "qualidade": "sem_dados"
-    },
     {
       "datetime": "2026-12-23T04:12:57",
       "sci_name": "Nyctidromus albicollis",
@@ -118973,6 +118962,17 @@
       "azimute": 250.0,
       "azimute_std": 0.0,
       "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-24T04:01:51",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.448,
+      "azimute": 1.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
       "qualidade": "ok"
     }
   ]
