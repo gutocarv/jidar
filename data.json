@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T02:00:02.691727",
+  "exported_at": "2026-12-25T02:15:02.030323",
   "hours": 48,
-  "total": 10583,
-  "ok": 10300,
+  "total": 10584,
+  "ok": 10301,
   "detections": [
     {
       "datetime": "2026-12-24T03:12:09",
@@ -116421,6 +116421,17 @@
       "azimute": 164.3,
       "azimute_std": 0.5,
       "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T02:01:09",
+      "sci_name": "Pulsatrix koeniswaldiana",
+      "com_name": "Pulsatrix koeniswaldiana",
+      "name_pt": "Murucututu-de-barriga-amarela",
+      "confidence": 0.477,
+      "azimute": 285.3,
+      "azimute_std": 0.7,
+      "quadrante": "O",
       "qualidade": "ok"
     }
   ]
