@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T19:15:02.078450",
+  "exported_at": "2026-12-25T19:30:02.464565",
   "hours": 48,
-  "total": 10645,
-  "ok": 10471,
+  "total": 10651,
+  "ok": 10476,
   "detections": [
-    {
-      "datetime": "2026-12-24T19:21:18",
-      "sci_name": "Megaceryle torquata",
-      "com_name": "Megaceryle torquata",
-      "name_pt": "Martim-pescador-grande",
-      "confidence": 0.597,
-      "azimute": 253.8,
-      "azimute_std": 0.7,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-24T20:38:21",
       "sci_name": "Strix virgata",
@@ -117101,6 +117090,83 @@
       "name_pt": "Tuju",
       "confidence": 0.854,
       "azimute": 282.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T19:13:16",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.503,
+      "azimute": 276.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T19:14:04",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.901,
+      "azimute": 273.8,
+      "azimute_std": 0.4,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T19:14:07",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.622,
+      "azimute": 273.2,
+      "azimute_std": 1.2,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T19:14:10",
+      "sci_name": "Egretta caerulea",
+      "com_name": "Egretta caerulea",
+      "name_pt": "Garça-azul",
+      "confidence": 0.478,
+      "azimute": 273.0,
+      "azimute_std": 1.2,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T19:16:43",
+      "sci_name": "Ramphastos toco",
+      "com_name": "Ramphastos toco",
+      "name_pt": "Tucanuçu",
+      "confidence": 0.856,
+      "azimute": 245.7,
+      "azimute_std": 56.3,
+      "quadrante": "SO",
+      "qualidade": "azimute_disperso"
+    },
+    {
+      "datetime": "2026-12-25T19:19:22",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.458,
+      "azimute": 281.8,
+      "azimute_std": 1.9,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T19:20:40",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.595,
+      "azimute": 275.0,
       "azimute_std": 0.0,
       "quadrante": "O",
       "qualidade": "ok"
