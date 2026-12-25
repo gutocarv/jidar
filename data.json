@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T20:00:01.985296",
+  "exported_at": "2026-12-25T20:15:02.474967",
   "hours": 48,
-  "total": 10655,
-  "ok": 10480,
+  "total": 10656,
+  "ok": 10481,
   "detections": [
     {
       "datetime": "2026-12-24T20:38:21",
@@ -117211,6 +117211,17 @@
       "name_pt": "Coruja-do-mato",
       "confidence": 0.477,
       "azimute": 270.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T20:08:40",
+      "sci_name": "Nyctidromus albicollis",
+      "com_name": "Nyctidromus albicollis",
+      "name_pt": "Bacurau",
+      "confidence": 0.44,
+      "azimute": 269.0,
       "azimute_std": 0.0,
       "quadrante": "O",
       "qualidade": "ok"
