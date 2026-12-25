@@ -43,7 +43,7 @@ O `rotation_offset` (calibração do Norte) é aplicado **uma única vez**, no `
 ## Requisitos
 
 - Raspberry Pi 4 ou 5 (**cooler ativo**: sem ele chegou a 82 °C e perdeu a rede), Raspberry Pi OS com Python 3.11+.
-- Um detector que grave num `birds.db` SQLite: BirdSuite ou BirdNET-Pi.
+- Um detector que grave num `birds.db` SQLite: [BirdSuite](https://github.com/EvaldoOliveira/BirdSuite) (Evaldo Oliveira) ou BirdNET-Pi.
 - [ReSpeaker USB 4-Mic Array](https://wiki.seeedstudio.com/ReSpeaker-USB-Mic-Array/) (USB `2886:0018`).
 - Uma conta no GitHub (para o mapa público; opcional).
 
@@ -138,7 +138,7 @@ Perguntas que o projeto ainda não sabe responder. Cada item pode virar uma issu
 
 ## Créditos
 
-[BirdNET](https://birdnet.cornell.edu/) (Cornell Lab of Ornithology / TU Chemnitz) · BirdNET-Pi · BirdSuite · [Seeed/ReSpeaker `usb_4_mic_array`](https://github.com/respeaker/usb_4_mic_array) (driver DOA) · miniaturas da Wikipedia.
+[BirdNET](https://birdnet.cornell.edu/) (Cornell Lab of Ornithology / TU Chemnitz) · BirdNET-Pi · [BirdSuite](https://github.com/EvaldoOliveira/BirdSuite) (Evaldo Oliveira; banco de dados e detecção de espécies) · [Seeed/ReSpeaker `usb_4_mic_array`](https://github.com/respeaker/usb_4_mic_array) (driver DOA) · miniaturas da Wikipedia.
 
 ## Licença
 

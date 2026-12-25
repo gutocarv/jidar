@@ -42,7 +42,7 @@ ReSpeaker → doa_logger.py → doa_log.csv ───────┤
 ## Requisitos
 
 - Raspberry Pi 4 o 5 (**ventilador activo**: sin él llegó a 82 °C y perdió la red), Raspberry Pi OS con Python 3.11+.
-- Un detector que escriba en un `birds.db` SQLite: BirdSuite o BirdNET-Pi.
+- Un detector que escriba en un `birds.db` SQLite: [BirdSuite](https://github.com/EvaldoOliveira/BirdSuite) (Evaldo Oliveira) o BirdNET-Pi.
 - [ReSpeaker USB 4-Mic Array](https://wiki.seeedstudio.com/ReSpeaker-USB-Mic-Array/) (USB `2886:0018`).
 - Una cuenta de GitHub (para el mapa público; opcional).
 
@@ -125,7 +125,7 @@ Preguntas que el proyecto aún no sabe responder. Cada punto puede convertirse e
 
 ## Créditos
 
-[BirdNET](https://birdnet.cornell.edu/) (Cornell Lab of Ornithology / TU Chemnitz) · BirdNET-Pi · BirdSuite · [Seeed/ReSpeaker `usb_4_mic_array`](https://github.com/respeaker/usb_4_mic_array) (driver DOA) · miniaturas de Wikipedia.
+[BirdNET](https://birdnet.cornell.edu/) (Cornell Lab of Ornithology / TU Chemnitz) · BirdNET-Pi · [BirdSuite](https://github.com/EvaldoOliveira/BirdSuite) (Evaldo Oliveira; base de datos y detección de especies) · [Seeed/ReSpeaker `usb_4_mic_array`](https://github.com/respeaker/usb_4_mic_array) (driver DOA) · miniaturas de Wikipedia.
 
 ## Licencia
 
