@@ -5,66 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-24T21:30:02.092820",
+  "exported_at": "2026-12-24T21:45:02.376492",
   "hours": 48,
-  "total": 10588,
-  "ok": 10305,
+  "total": 10584,
+  "ok": 10301,
   "detections": [
-    {
-      "datetime": "2026-12-23T21:32:18",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.494,
-      "azimute": 282.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-23T21:36:54",
-      "sci_name": "Lurocalis semitorquatus",
-      "com_name": "Lurocalis semitorquatus",
-      "name_pt": "Tuju",
-      "confidence": 0.411,
-      "azimute": 281.7,
-      "azimute_std": 0.5,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-23T21:38:51",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.485,
-      "azimute": 276.0,
-      "azimute_std": 0.6,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-23T21:38:54",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.693,
-      "azimute": 275.8,
-      "azimute_std": 0.4,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-23T21:39:03",
-      "sci_name": "Strix hylophila",
-      "com_name": "Strix hylophila",
-      "name_pt": "Coruja-listrada",
-      "confidence": 0.436,
-      "azimute": 276.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-23T21:53:06",
       "sci_name": "Strix virgata",
@@ -116476,6 +116421,17 @@
       "azimute": 180.4,
       "azimute_std": 0.5,
       "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-24T21:27:12",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.441,
+      "azimute": 252.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
       "qualidade": "ok"
     }
   ]
