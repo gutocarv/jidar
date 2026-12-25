@@ -5,88 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T18:30:02.506532",
+  "exported_at": "2026-12-25T18:45:02.448075",
   "hours": 48,
-  "total": 10653,
-  "ok": 10479,
+  "total": 10646,
+  "ok": 10472,
   "detections": [
-    {
-      "datetime": "2026-12-24T18:32:33",
-      "sci_name": "Turdus leucomelas",
-      "com_name": "Turdus leucomelas",
-      "name_pt": "Sabiá-barranco",
-      "confidence": 0.431,
-      "azimute": 165.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T18:32:36",
-      "sci_name": "Turdus leucomelas",
-      "com_name": "Turdus leucomelas",
-      "name_pt": "Sabiá-barranco",
-      "confidence": 0.413,
-      "azimute": 165.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T18:33:30",
-      "sci_name": "Todirostrum poliocephalum",
-      "com_name": "Todirostrum poliocephalum",
-      "name_pt": "Teque-teque",
-      "confidence": 0.848,
-      "azimute": 217.0,
-      "azimute_std": 0.0,
-      "quadrante": "SO",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T18:35:24",
-      "sci_name": "Turdus rufiventris",
-      "com_name": "Turdus rufiventris",
-      "name_pt": "Sabiá-laranjeira",
-      "confidence": 0.484,
-      "azimute": 179.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T18:38:18",
-      "sci_name": "Todirostrum poliocephalum",
-      "com_name": "Todirostrum poliocephalum",
-      "name_pt": "Teque-teque",
-      "confidence": 0.639,
-      "azimute": 116.0,
-      "azimute_std": 0.0,
-      "quadrante": "SE",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T18:38:24",
-      "sci_name": "Todirostrum poliocephalum",
-      "com_name": "Todirostrum poliocephalum",
-      "name_pt": "Teque-teque",
-      "confidence": 0.738,
-      "azimute": 116.0,
-      "azimute_std": 0.0,
-      "quadrante": "SE",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T18:38:42",
-      "sci_name": "Todirostrum poliocephalum",
-      "com_name": "Todirostrum poliocephalum",
-      "name_pt": "Teque-teque",
-      "confidence": 0.559,
-      "azimute": 116.0,
-      "azimute_std": 0.0,
-      "quadrante": "SE",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-24T18:40:39",
       "sci_name": "Turdus rufiventris",
