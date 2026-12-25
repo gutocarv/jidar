@@ -1,0 +1,38 @@
+name: Questão aberta / Open question
+description: Uma pergunta que o jidar ainda não sabe responder / A question jidar cannot answer yet
+title: "[Questão] "
+labels: ["questão aberta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Uma questão por issue. O histórico da discussão fica aqui, nos comentários, para quem chegar depois.
+        One question per issue. The discussion history stays here, in the comments, for whoever comes later.
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: Pergunta / Question
+    validations:
+      required: true
+  - type: textarea
+    id: hipotese
+    attributes:
+      label: Hipótese / Hypothesis
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: Evidência até agora / Evidence so far
+      description: Janela de dados usada (datas), espécies, e se o resultado é preliminar. / Data window (dates), species, and whether the result is preliminary.
+  - type: textarea
+    id: teste
+    attributes:
+      label: Como testar / How to test
+  - type: textarea
+    id: criterio
+    attributes:
+      label: Critério de sucesso / Success criterion
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Estado do hardware / Hardware state
+      description: Modelo do array, firmware (1 ou 6 canais), posição do microfone (dentro ou fora de casa), data da última calibração do Norte. / Array model, firmware (1 or 6 channels), mic position (indoors or outdoors), date of the last North calibration.

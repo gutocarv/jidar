@@ -1,0 +1,53 @@
+name: Experimento controlado / Controlled experiment
+description: Playback ou teste de gravação com condições registradas / Playback or recording test with logged conditions
+title: "[Experimento] "
+labels: ["experimento"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Um experimento por issue. Resultados e ajustes entram como comentários; feche com a conclusão.
+        One experiment per issue. Results and adjustments go in comments; close with the conclusion.
+  - type: input
+    id: periodo
+    attributes:
+      label: Início e fim / Start and end
+      description: Data e hora locais (informe o fuso). / Local date and time (state the time zone).
+    validations:
+      required: true
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo / Goal
+      description: O que este experimento deve responder (link para a questão aberta, se houver). / What this experiment should answer (link the open question, if any).
+    validations:
+      required: true
+  - type: textarea
+    id: posicoes
+    attributes:
+      label: Posições medidas / Measured positions
+      description: Azimute e distância de cada fonte ao microfone, e como foram medidos. / Azimuth and distance of each source to the microphone, and how they were measured.
+  - type: textarea
+    id: fonte
+    attributes:
+      label: Fonte sonora / Sound source
+      description: Arquivo tocado, nível aproximado, se é som biológico ou não. Prefira sons não biológicos. / File played, approximate level, biological or not. Prefer non-biological sounds.
+  - type: textarea
+    id: equipamento
+    attributes:
+      label: Equipamento e parâmetros / Equipment and parameters
+      description: Array, firmware, canal gravado, parâmetros do chip alterados (por exemplo AGC, supressão de ruído). / Array, firmware, recorded channel, chip parameters changed (e.g. AGC, noise suppression).
+  - type: dropdown
+    id: excluir
+    attributes:
+      label: Janela a excluir do mapa público? / Exclude window from the public map?
+      options:
+        - Sim / Yes
+        - Não / No
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Resultado / Result
+      description: Pode ficar vazio ao abrir; atualize nos comentários. / May be empty on opening; update in the comments.

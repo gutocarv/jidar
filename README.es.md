@@ -110,7 +110,7 @@ Micrófono exterior (extensión USB activa de 4 m, caja IP67) · segundo ReSpeak
 
 ## Preguntas abiertas (sugerencias de issues)
 
-Preguntas que el proyecto aún no sabe responder. Cada punto puede convertirse en un issue; las dudas y contribuciones son bienvenidas. Los números provienen de un análisis preliminar (diciembre de 2026, pocos días de datos) y valen como indicio, no como resultado.
+Preguntas que el proyecto aún no sabe responder. Cada punto puede convertirse en un issue (plantillas listas; véase [CONTRIBUTING.md](CONTRIBUTING.md)); las dudas y contribuciones son bienvenidas. Los números provienen de un análisis preliminar (diciembre de 2026, pocos días de datos) y valen como indicio, no como resultado.
 
 1. **¿El azimut pertenece al ave más fuerte del momento?** En ~69% de las detecciones `ok` hay otra especie dentro de ±3 s, y en ~98% de esos pares el azimut es prácticamente el mismo (≤3°). Hipótesis: el DOA sigue a la fuente dominante, y las especies de canto débil heredan la dirección de la más fuerte. Prueba: dos fuentes simultáneas con volúmenes relativos variados.
 2. **¿El audio procesado del chip favorece a la fuente más fuerte?** El canal 0 del ReSpeaker pasa por cancelación de eco, supresión de ruido, control de ganancia y detección de voz, pensados para el habla. Comparar con los canales brutos 1–4 y probar los parámetros de `tuning.py` con el mismo playback.

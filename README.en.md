@@ -123,7 +123,7 @@ Outdoor microphone (4 m active USB extension, IP67 case) · second ReSpeaker for
 
 ## Open questions (issue suggestions)
 
-Questions the project cannot answer yet. Each item can become an issue; questions and contributions are welcome. The numbers come from a preliminary analysis (December 2026, a few days of data) and are indications, not results.
+Questions the project cannot answer yet. Each item can become an issue (templates ready; see [CONTRIBUTING.md](CONTRIBUTING.md)); questions and contributions are welcome. The numbers come from a preliminary analysis (December 2026, a few days of data) and are indications, not results.
 
 1. **Does the azimuth belong to the loudest bird of the moment?** In ~69% of `ok` detections another species is present within ±3 s, and in ~98% of those pairs the azimuth is practically the same (≤3°). Hypothesis: the DOA follows the dominant source, and quiet singers inherit the direction of the loudest one. Test: two simultaneous sources with varied relative levels.
 2. **Does the chip's processed audio favour the loudest source?** ReSpeaker channel 0 goes through echo cancellation, noise suppression, gain control and voice detection, all aimed at speech. Compare with raw channels 1–4 and test the `tuning.py` parameters with the same playback.
