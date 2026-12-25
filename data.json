@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T20:15:02.474967",
+  "exported_at": "2026-12-25T20:30:02.603735",
   "hours": 48,
-  "total": 10656,
-  "ok": 10481,
+  "total": 10657,
+  "ok": 10482,
   "detections": [
     {
       "datetime": "2026-12-24T20:38:21",
@@ -117222,6 +117222,17 @@
       "name_pt": "Bacurau",
       "confidence": 0.44,
       "azimute": 269.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T20:13:55",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.483,
+      "azimute": 276.0,
       "azimute_std": 0.0,
       "quadrante": "O",
       "qualidade": "ok"
