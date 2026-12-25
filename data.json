@@ -5,33 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T20:30:02.603735",
+  "exported_at": "2026-12-25T20:45:02.212621",
   "hours": 48,
-  "total": 10657,
-  "ok": 10482,
+  "total": 10655,
+  "ok": 10480,
   "detections": [
-    {
-      "datetime": "2026-12-24T20:38:21",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.522,
-      "azimute": 254.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T20:39:18",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.537,
-      "azimute": 255.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-24T20:41:51",
       "sci_name": "Strix virgata",
