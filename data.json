@@ -5,88 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T03:45:02.323047",
+  "exported_at": "2026-12-25T04:00:01.801998",
   "hours": 48,
-  "total": 10581,
-  "ok": 10298,
+  "total": 10576,
+  "ok": 10293,
   "detections": [
-    {
-      "datetime": "2026-12-24T03:47:30",
-      "sci_name": "Thamnophilus doliatus",
-      "com_name": "Thamnophilus doliatus",
-      "name_pt": "Choca-barrada",
-      "confidence": 0.566,
-      "azimute": 1.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T03:48:18",
-      "sci_name": "Thamnophilus doliatus",
-      "com_name": "Thamnophilus doliatus",
-      "name_pt": "Choca-barrada",
-      "confidence": 0.575,
-      "azimute": 250.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T03:48:21",
-      "sci_name": "Thamnophilus doliatus",
-      "com_name": "Thamnophilus doliatus",
-      "name_pt": "Choca-barrada",
-      "confidence": 0.599,
-      "azimute": 250.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T03:48:27",
-      "sci_name": "Thamnophilus doliatus",
-      "com_name": "Thamnophilus doliatus",
-      "name_pt": "Choca-barrada",
-      "confidence": 0.565,
-      "azimute": 250.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T03:48:33",
-      "sci_name": "Thamnophilus doliatus",
-      "com_name": "Thamnophilus doliatus",
-      "name_pt": "Choca-barrada",
-      "confidence": 0.599,
-      "azimute": 250.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T03:48:42",
-      "sci_name": "Thamnophilus doliatus",
-      "com_name": "Thamnophilus doliatus",
-      "name_pt": "Choca-barrada",
-      "confidence": 0.637,
-      "azimute": 250.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T03:48:45",
-      "sci_name": "Thamnophilus doliatus",
-      "com_name": "Thamnophilus doliatus",
-      "name_pt": "Choca-barrada",
-      "confidence": 0.41,
-      "azimute": 250.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-24T04:01:51",
       "sci_name": "Megascops choliba",
@@ -116399,6 +116322,28 @@
       "azimute": 285.3,
       "azimute_std": 0.7,
       "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T03:49:27",
+      "sci_name": "Nyctidromus albicollis",
+      "com_name": "Nyctidromus albicollis",
+      "name_pt": "Bacurau",
+      "confidence": 0.762,
+      "azimute": 127.0,
+      "azimute_std": 40.7,
+      "quadrante": "SE",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T03:51:03",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.589,
+      "azimute": 160.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
       "qualidade": "ok"
     }
   ]
