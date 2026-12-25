@@ -5,33 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T03:30:02.759626",
+  "exported_at": "2026-12-25T03:45:02.323047",
   "hours": 48,
-  "total": 10583,
-  "ok": 10300,
+  "total": 10581,
+  "ok": 10298,
   "detections": [
-    {
-      "datetime": "2026-12-24T03:32:36",
-      "sci_name": "Thamnophilus doliatus",
-      "com_name": "Thamnophilus doliatus",
-      "name_pt": "Choca-barrada",
-      "confidence": 0.423,
-      "azimute": 12.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T03:34:21",
-      "sci_name": "Nyctibius griseus",
-      "com_name": "Nyctibius griseus",
-      "name_pt": "Urutau",
-      "confidence": 0.422,
-      "azimute": 3.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-24T03:47:30",
       "sci_name": "Thamnophilus doliatus",
