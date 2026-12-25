@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T19:30:02.464565",
+  "exported_at": "2026-12-25T19:45:01.636279",
   "hours": 48,
-  "total": 10651,
-  "ok": 10476,
+  "total": 10654,
+  "ok": 10479,
   "detections": [
     {
       "datetime": "2026-12-24T20:38:21",
@@ -117168,6 +117168,39 @@
       "confidence": 0.595,
       "azimute": 275.0,
       "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T19:28:01",
+      "sci_name": "Ramphastos toco",
+      "com_name": "Ramphastos toco",
+      "name_pt": "Tucanuçu",
+      "confidence": 0.513,
+      "azimute": 268.3,
+      "azimute_std": 0.5,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T19:28:22",
+      "sci_name": "Cacicus haemorrhous",
+      "com_name": "Cacicus haemorrhous",
+      "name_pt": "Guaxe",
+      "confidence": 0.634,
+      "azimute": 269.3,
+      "azimute_std": 0.5,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T19:38:52",
+      "sci_name": "Ramphastos toco",
+      "com_name": "Ramphastos toco",
+      "name_pt": "Tucanuçu",
+      "confidence": 0.767,
+      "azimute": 275.2,
+      "azimute_std": 0.4,
       "quadrante": "O",
       "qualidade": "ok"
     }
