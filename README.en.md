@@ -121,6 +121,21 @@ More detail and the log of real-world problems in [`docs/FIELD_NOTES.md`](docs/F
 
 Outdoor microphone (4 m active USB extension, IP67 case) · second ReSpeaker for elevation · multiple stations on one map · angular heatmap.
 
+## Open questions (issue suggestions)
+
+Questions the project cannot answer yet. Each item can become an issue; questions and contributions are welcome. The numbers come from a preliminary analysis (December 2026, a few days of data) and are indications, not results.
+
+1. **Does the azimuth belong to the loudest bird of the moment?** In ~69% of `ok` detections another species is present within ±3 s, and in ~98% of those pairs the azimuth is practically the same (≤3°). Hypothesis: the DOA follows the dominant source, and quiet singers inherit the direction of the loudest one. Test: two simultaneous sources with varied relative levels.
+2. **Does the chip's processed audio favour the loudest source?** ReSpeaker channel 0 goes through echo cancellation, noise suppression, gain control and voice detection, all aimed at speech. Compare with raw channels 1–4 and test the `tuning.py` parameters with the same playback.
+3. **Direction per frequency band.** Record short 4-channel raw clips per detection and compute direction only in each species' band, to separate simultaneous voices.
+4. **Outdoor microphone.** Recalibrate North and check East (90°). Success criteria: median step between songs below ~15°; azimuth deviation oscillating at 1–3° instead of 0; angles that repeat across bouts stop appearing.
+5. **Second array.** Placed away from the first: triangulation (position). Placed with it, plane vertical: altitude. Two units share the same USB ID and have no serial number, so they must be told apart by physical port.
+6. **"Alone" vs "in chorus" flag.** Mark on the map detections with another species within ±3 s, to show which directions are more reliable.
+7. **Per-species trail (film).** Bout limit per species, a "perches" mode for burst singers, and the comparison between one bird hopping branch to branch, two birds, and artefact.
+8. **Controlled experiments.** Playback protocol (measured positions, two sources, reflections, A/B of parameters) with every experiment logged and its window kept off the map; prefer non-biological sounds.
+9. **Other microphones.** Separate, widely spaced microphones need a common clock (a single multichannel interface); assess cost and synchronisation.
+10. **Hardware health indicators.** Recompute after every change: share of detections with another species within ±3 s at the same azimuth, share of songs with deviation 0, median step, and overlap of azimuth distributions across days at the same hours.
+
 ## Credits
 
 [BirdNET](https://birdnet.cornell.edu/) (Cornell Lab of Ornithology / TU Chemnitz) · BirdNET-Pi · BirdSuite · [Seeed/ReSpeaker `usb_4_mic_array`](https://github.com/respeaker/usb_4_mic_array) (DOA driver) · Wikipedia thumbnails.

@@ -121,6 +121,21 @@ Mais detalhes e o histórico de problemas em [`docs/NOTAS_DE_CAMPO.md`](docs/NOT
 
 Microfone externo (extensão USB ativa de 4 m, caixa IP67) · segundo ReSpeaker para altitude · várias estações num mesmo mapa · mapa de calor angular.
 
+## Questões abertas (sugestões de issues)
+
+Perguntas que o projeto ainda não sabe responder. Cada item pode virar uma issue; dúvidas e contribuições são bem-vindas. Os números vêm de uma análise preliminar (dezembro de 2026, poucos dias de dados) e valem como indício, não como resultado.
+
+1. **O azimute pertence à ave mais forte do momento?** Em ~69% das detecções `ok` há outra espécie em ±3 s, e em ~98% desses pares o azimute é praticamente o mesmo (≤3°). Hipótese: o DOA segue a fonte dominante, e espécies de canto fraco herdam a direção da mais forte. Teste: duas fontes simultâneas com volumes relativos variados.
+2. **O áudio processado do chip favorece a fonte mais forte?** O canal 0 do ReSpeaker passa por cancelamento de eco, supressão de ruído, controle de ganho e detecção de voz, voltados à fala. Comparar com os canais brutos 1–4 e testar os parâmetros do `tuning.py` com o mesmo playback.
+3. **Direção por faixa de frequência.** Gravar recortes dos 4 canais brutos por detecção e calcular a direção só na faixa de cada espécie, para separar vozes simultâneas.
+4. **Microfone ao ar livre.** Recalibrar o Norte e conferir o Leste (90°). Critérios de sucesso: passo mediano entre cantos abaixo de ~15°; desvio do azimute oscilando em 1–3° em vez de 0; ângulos que se repetem entre bouts deixam de aparecer.
+5. **Segundo array.** Afastado do primeiro: triangulação (posição). Junto, com o plano na vertical: altura. Dois aparelhos têm o mesmo ID USB e nenhum número de série, então é preciso identificá-los pela porta física.
+6. **Marcação "sozinha" × "em coro".** Marcar no mapa as detecções com outra espécie em ±3 s, para mostrar quais direções são mais confiáveis.
+7. **Trilha por espécie (filme).** Limite de bout por espécie, modo "poleiros" para quem canta em rajadas, e a comparação entre uma ave pulando de galho em galho, duas aves e artefato.
+8. **Experimentos controlados.** Protocolo de playbacks (posições medidas, duas fontes, reflexos, A/B de parâmetros) com registro de cada experimento e janelas fora do mapa; preferir sons não biológicos.
+9. **Outros microfones.** Microfones avulsos e espaçados pedem um relógio comum (uma interface multicanal única); avaliar custo e sincronismo.
+10. **Indicadores de saúde do hardware.** Recalcular após cada mudança: fração das detecções com outra espécie em ±3 s no mesmo azimute, fração de cantos com desvio 0, passo mediano e sobreposição das distribuições de azimute entre dias no mesmo horário.
+
 ## Créditos
 
 [BirdNET](https://birdnet.cornell.edu/) (Cornell Lab of Ornithology / TU Chemnitz) · BirdNET-Pi · BirdSuite · [Seeed/ReSpeaker `usb_4_mic_array`](https://github.com/respeaker/usb_4_mic_array) (driver DOA) · miniaturas da Wikipedia.
