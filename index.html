@@ -25,6 +25,7 @@ header a{font-size:11px;color:var(--mut);text-decoration:none;opacity:.6}
 #zoom-ctl button{width:30px;height:30px;background:var(--card);border:.5px solid rgba(var(--inkrgb),.18);color:var(--txt);border-radius:6px;font-size:16px;cursor:pointer;line-height:1}
 #zoom-ctl button:hover{background:var(--card-h)}
 #hint{position:absolute;left:10px;top:10px;font-size:11px;color:rgba(var(--inkrgb),.3);pointer-events:none}
+#viz-ctl{position:absolute;left:10px;top:30px;display:flex;gap:4px}
 #empty{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:var(--mut);font-size:13px;pointer-events:none;text-align:center;padding:2rem}
 #tooltip{position:fixed;background:var(--card);border:.5px solid rgba(var(--inkrgb),.15);border-radius:6px;padding:8px 10px;font-size:12px;pointer-events:none;display:none;z-index:100;line-height:1.7;min-width:160px}
 .tt-name{font-weight:500;margin-bottom:2px}.tt-sci{color:var(--mut);font-style:italic;font-size:11px}.tt-row{color:var(--mut)}
@@ -114,6 +115,10 @@ header a{font-size:11px;color:var(--mut);text-decoration:none;opacity:.6}
 <div id="map-area">
   <canvas id="c"></canvas>
   <div id="hint">arraste para mover · role para dar zoom</div>
+  <div id="viz-ctl" role="group" aria-label="forma de mostrar os cantos">
+    <button class="btn" data-v="violin" title="distribuição das direções, um anel por espécie">violinos</button>
+    <button class="btn" data-v="dots" title="um ponto por canto">pontos</button>
+  </div>
   <div id="zoom-ctl">
     <button id="z-in" title="aproximar">+</button>
     <button id="z-out" title="afastar">−</button>
@@ -420,7 +425,104 @@ function drawMic(u){
 let hits=[];
 function visibleDets(){return winDets.filter(d=>sel.has(d.sci_name))}
 
+/* ---------- violinos circulares ----------
+   Um anel por especie em volta do microfone. A largura do violino em cada angulo e a
+   densidade de cantos naquela direcao (nucleo gaussiano circular), normalizada pelo pico
+   de cada anel: compara a forma, nao a quantidade. Com muitas especies, um anel por grupo. */
+const KDE_SD=6;          // suavizacao, em graus
+const MIN_KDE=5;         // abaixo disso nao ha distribuicao: mostra os cantos um a um
+const MAX_SP_LANES=8;    // acima disso, agrupa por grupo taxonomico
+const KDE_KERNEL=Array.from({length:6*KDE_SD+1},(_,i)=>Math.exp(-.5*((i-3*KDE_SD)/KDE_SD)**2));
+let viz='violin';try{if(localStorage.getItem('jidar_viz')==='dots')viz='dots'}catch(e){}
+let lanes=[],hoverV=null;
+
+function buildLanes(){
+  const vis=visibleDets(),byGroup=new Set(vis.map(d=>d.sci_name)).size>MAX_SP_LANES,m=new Map();
+  vis.forEach(d=>{
+    const key=byGroup?d.fam:d.sci_name;let l=m.get(key);
+    if(!l){l={key,byGroup,name:byGroup?(FAMILY_LABEL[d.fam]||d.fam):(d.name_pt||d.sci_name),color:d.color,d,n:0,az:[],bins:new Float64Array(360),species:new Set()};m.set(key,l)}
+    l.n++;l.az.push(d.azimute);l.bins[((Math.round(d.azimute)%360)+360)%360]++;l.species.add(d.sci_name);
+  });
+  const out=[...m.values()].sort((a,b)=>b.n-a.n);
+  const rOut=RADAR_R-2,rIn=RADAR_R*.42,pitch=Math.min(RADAR_R*.24,(rOut-rIn)/Math.max(1,out.length));
+  out.forEach((l,i)=>{
+    l.r=rOut-pitch*(i+.5);l.hw=pitch*.46;
+    l.f=new Float64Array(360);
+    for(let a=0;a<360;a++) if(l.bins[a]) KDE_KERNEL.forEach((k,j)=>{l.f[(a+j-3*KDE_SD+360)%360]+=l.bins[a]*k});
+    const mx=Math.max(...l.f);for(let a=0;a<360;a++)l.f[a]/=mx;
+  });
+  return out;
+}
+// nome escrito ao longo do anel, no trecho mais vazio
+function laneLabel(l,u){
+  const fs=Math.max(8.5*u,Math.min(11*u,l.hw*1.5));
+  ctx.font='500 '+fs+'px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+  const ws=[...l.name].map(c=>ctx.measureText(c).width),w=ws.reduce((a,b)=>a+b,0);
+  const half=Math.min(175,Math.ceil(w/l.r/2*180/Math.PI)+3);let best=0,bc=Infinity;
+  for(let a=0;a<360;a+=3){let c=0;for(let j=-half;j<=half;j++)c+=l.f[(a+j+360)%360];if(c<bc-1e-9){bc=c;best=a}}
+  const low=best>90&&best<270,dir=low?-1:1;let ang=rad(best-90)-dir*w/l.r/2;
+  const put=[];[...l.name].forEach((ch,i)=>{const st=ws[i]/l.r/2*dir;ang+=st;put.push([ch,ang]);ang+=st});
+  ctx.lineJoin='round';ctx.lineWidth=3*u;ctx.strokeStyle=THEME==='dark'?'#0c0c0a':'#f6f4ee';ctx.fillStyle=l.color;
+  for(const pass of ['strokeText','fillText']) put.forEach(([ch,a])=>{
+    ctx.save();ctx.translate(micX+l.r*Math.cos(a),micY+l.r*Math.sin(a));ctx.rotate(a+dir*Math.PI/2);ctx[pass](ch,0,0);ctx.restore();
+  });
+}
+function drawViolins(u){
+  hits=[];lanes=buildLanes();
+  lanes.forEach(l=>{
+    const on=(hoverV&&hoverV.key===l.key)||(!l.byGroup&&selectedSci===l.key);
+    ctx.strokeStyle=l.color+(on?'cc':'55');ctx.lineWidth=(on?1:.6)*u;
+    ctx.beginPath();ctx.arc(micX,micY,l.r,0,Math.PI*2);ctx.stroke();
+    ctx.fillStyle=l.color+(on?'ee':'a8');ctx.strokeStyle=l.color;ctx.lineWidth=(on?1.4:.8)*u;
+    if(l.n<MIN_KDE){
+      l.az.forEach(a=>{const r=rad(a-90);ctx.beginPath();ctx.arc(micX+l.r*Math.cos(r),micY+l.r*Math.sin(r),Math.min(3.5*u,l.hw),0,Math.PI*2);ctx.fill();ctx.stroke()});
+    }else{
+      // borda externa num sentido, interna no outro: o miolo fica vazado
+      ctx.beginPath();
+      for(const side of [1,-1]){
+        for(let i=0;i<=360;i++){
+          const a=side>0?i:360-i,r=rad(a-90),q=l.r+side*l.hw*l.f[a%360];
+          ctx[i?'lineTo':'moveTo'](micX+q*Math.cos(r),micY+q*Math.sin(r));
+        }
+        ctx.closePath();
+      }
+      ctx.fill();if(on)ctx.stroke();
+    }
+  });
+  if(hoverV){
+    const l=lanes.find(q=>q.key===hoverV.key),r=rad(hoverV.az-90);
+    if(l){ctx.strokeStyle=ink(.7);ctx.lineWidth=1*u;ctx.setLineDash([3*u,3*u]);ctx.beginPath();ctx.moveTo(micX,micY);ctx.lineTo(micX+(l.r+l.hw)*Math.cos(r),micY+(l.r+l.hw)*Math.sin(r));ctx.stroke();ctx.setLineDash([])}
+  }
+  lanes.forEach(l=>laneLabel(l,u));
+}
+function violinAt(sx,sy){
+  const w=toWorld(sx,sy),dx=w.x-micX,dy=w.y-micY,r=Math.hypot(dx,dy);
+  const l=lanes.find(q=>Math.abs(r-q.r)<=q.hw/.92);if(!l)return null;
+  return{key:l.key,lane:l,az:(Math.atan2(dy,dx)*180/Math.PI+450)%360};
+}
+function hoverViolin(e){
+  const v=violinAt(e.offsetX,e.offsetY),tip=$('tooltip');
+  if(v||hoverV)dirty=true;hoverV=v;
+  if(!v){tip.style.display='none';return}
+  const l=v.lane,near=l.az.filter(a=>Math.abs((a-v.az+540)%360-180)<=10).length;
+  $('tt-name').innerHTML=`<span class="tt-dot" style="background:${l.color}"></span>${esc(l.name)}`;
+  $('tt-sci').textContent=l.byGroup?l.species.size+(l.species.size===1?' espécie':' espécies'):l.key;
+  $('tt-time').textContent=`♪ ${l.n} ${l.n===1?'canto':'cantos'} no recorte`;
+  $('tt-az').textContent=`⟳ ${v.az.toFixed(0)}° ± 10°: ${near} (${(near/l.n*100).toFixed(0)}%)`;
+  $('tt-conf').textContent='';
+  tip.style.display='block';tip.style.left=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-6)+'px';tip.style.top=(e.clientY-10)+'px';
+}
+function setViz(v,persist){
+  viz=v;hoverV=null;hoverD=null;$('tooltip').style.display='none';
+  document.querySelectorAll('#viz-ctl button').forEach(b=>{b.classList.toggle('on',b.dataset.v===v);b.setAttribute('aria-pressed',b.dataset.v===v)});
+  if(persist){try{localStorage.setItem('jidar_viz',v)}catch(e){}}
+  dirty=true;
+}
+document.querySelectorAll('#viz-ctl button').forEach(b=>b.onclick=()=>setViz(b.dataset.v,true));
+setViz(viz,false);
+
 function drawDetections(u){
+  if(viz==='violin'){drawViolins(u);return}
   hits=[];
   const vis=visibleDets();
   const R=RADAR_R-16;
@@ -529,10 +631,11 @@ canvas.addEventListener('pointermove',e=>{
 function endPtr(e){
   const wasClick=ptrs.size===1&&moved<=4&&e.type==='pointerup';
   ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(ptrs.size===0){pan=null;canvas.classList.remove('drag')}
-  if(wasClick){const h=hitAt(e.offsetX,e.offsetY);if(h)openPanel(h.d);else closePanel()}
+  if(wasClick&&viz==='violin'){const v=violinAt(e.offsetX,e.offsetY);if(v)hoverViolin(e);if(v&&!v.lane.byGroup)openPanel(v.lane.d);else closePanel()}
+  else if(wasClick){const h=hitAt(e.offsetX,e.offsetY);if(h)openPanel(h.d);else closePanel()}
 }
 canvas.addEventListener('pointerup',endPtr);canvas.addEventListener('pointercancel',endPtr);
-canvas.addEventListener('pointerleave',()=>{hoverD=null;$('tooltip').style.display='none';dirty=true});
+canvas.addEventListener('pointerleave',()=>{hoverD=null;hoverV=null;$('tooltip').style.display='none';dirty=true});
 canvas.addEventListener('wheel',e=>{e.preventDefault();zoomAt(e.offsetX,e.offsetY,Math.exp(-e.deltaY*(e.ctrlKey?.008:.0011)))},{passive:false});
 canvas.addEventListener('dblclick',e=>zoomAt(e.offsetX,e.offsetY,2));
 $('z-in').onclick=()=>zoomAt(CX,CY,1.4);$('z-out').onclick=()=>zoomAt(CX,CY,1/1.4);
@@ -544,6 +647,7 @@ function hitAt(sx,sy){
   return best;
 }
 function hover(e){
+  if(viz==='violin'){hoverViolin(e);return}
   const h=hitAt(e.offsetX,e.offsetY),tip=$('tooltip');
   const nd=h?h.d:null;if(nd!==hoverD){hoverD=nd;dirty=true}
   if(!h){tip.style.display='none';return}
@@ -788,7 +892,7 @@ $('sp-actions').onclick=e=>{
 
 function updateStats(){
   const vis=visibleDets().length;
-  $('stats').innerHTML=`<b>${vis}</b> pontos no mapa · <b>${winDets.length}</b> no recorte · <b>${det.length}</b> com direção de ${totalAll} detecções`;
+  $('stats').innerHTML=`<b>${vis}</b> cantos no mapa · <b>${winDets.length}</b> no recorte · <b>${det.length}</b> com direção de ${totalAll} detecções`;
   $('empty').style.display=vis?'none':'flex';
 }
 
@@ -839,9 +943,10 @@ resize();resizeTl();loop();loadData();
    <h3>Como ler o mapa</h3>
    <ul>
     <li>No centro está a planta da casa, com o <b>Norte para cima</b>.</li>
-    <li>Cada <b>ponto é um canto</b>, colocado na direção de onde o som chegou. A cor indica o grupo de aves.</li>
-    <li>Passe o mouse (ou toque) num ponto para ver a espécie, a hora e a confiança da identificação.</li>
-    <li><b>Só a direção conta.</b> A distância até o centro não é distância real: os pontos são espalhados um pouco só para não se sobreporem.</li>
+    <li>Cada <b>anel é uma espécie</b>, em volta do microfone. Onde o anel engrossa, mais cantos vieram daquela direção. A cor indica o grupo de aves.</li>
+    <li>Cada anel tem sua própria escala: compare as <b>formas</b>, não as larguras entre espécies. Com mais de 8 espécies, os anéis passam a ser por grupo; com menos de 5 cantos, aparecem os pontos.</li>
+    <li>Passe o mouse (ou toque) num anel para ver quantos cantos vieram dali. Em <b>pontos</b>, cada ponto é um canto, com hora e confiança.</li>
+    <li><b>Só a direção conta.</b> A distância até o centro não é distância real: os anéis só separam as espécies, e os pontos são espalhados um pouco para não se sobreporem.</li>
     <li>No painel de espécies, escolha quantas quiser ao mesmo tempo. Na linha do tempo, embaixo, arraste a janela para escolher o período, por exemplo duas horas a partir das 16h. Zoom: roda do mouse ou pinça.</li>
    </ul>
    <h3>Como funciona, em poucas palavras</h3>
@@ -856,9 +961,10 @@ resize();resizeTl();loop();loadData();
    <h3>How to read the map</h3>
    <ul>
     <li>The house plan sits in the centre, with <b>North up</b>.</li>
-    <li>Each <b>dot is one song</b>, placed in the direction the sound arrived from. Colour shows the bird group.</li>
-    <li>Hover (or tap) a dot to see the species, time and identification confidence.</li>
-    <li><b>Only direction matters.</b> Distance from the centre is not real distance: dots are spread slightly just to avoid overlap.</li>
+    <li>Each <b>ring is one species</b>, drawn around the microphone. Where the ring swells, more songs came from that direction. Colour shows the bird group.</li>
+    <li>Each ring has its own scale: compare <b>shapes</b>, not widths between species. Above 8 species the rings switch to bird groups; below 5 songs you see the dots.</li>
+    <li>Hover (or tap) a ring to see how many songs came from there. Under <b>pontos</b>, each dot is one song, with time and confidence.</li>
+    <li><b>Only direction matters.</b> Distance from the centre is not real distance: rings only separate the species, and dots are spread slightly to avoid overlap.</li>
     <li>In the species panel, pick as many as you like at once. On the timeline below, drag the window to choose a period, e.g. two hours from 4 pm. Zoom: mouse wheel or pinch.</li>
    </ul>
    <h3>How it works, briefly</h3>
@@ -873,9 +979,10 @@ resize();resizeTl();loop();loadData();
    <h3>Cómo leer el mapa</h3>
    <ul>
     <li>En el centro está el plano de la casa, con el <b>Norte arriba</b>.</li>
-    <li>Cada <b>punto es un canto</b>, ubicado en la dirección de donde llegó el sonido. El color indica el grupo de aves.</li>
-    <li>Pasa el cursor (o toca) un punto para ver la especie, la hora y la confianza de la identificación.</li>
-    <li><b>Solo cuenta la dirección.</b> La distancia al centro no es distancia real: los puntos se dispersan un poco solo para que no se superpongan.</li>
+    <li>Cada <b>anillo es una especie</b>, alrededor del micrófono. Donde el anillo se ensancha, llegaron más cantos de esa dirección. El color indica el grupo de aves.</li>
+    <li>Cada anillo tiene su propia escala: compara las <b>formas</b>, no los anchos entre especies. Con más de 8 especies, los anillos pasan a ser por grupo; con menos de 5 cantos, se ven los puntos.</li>
+    <li>Pasa el cursor (o toca) un anillo para ver cuántos cantos vinieron de ahí. En <b>pontos</b>, cada punto es un canto, con hora y confianza.</li>
+    <li><b>Solo cuenta la dirección.</b> La distancia al centro no es distancia real: los anillos solo separan las especies, y los puntos se dispersan un poco para que no se superpongan.</li>
     <li>En el panel de especies, elige las que quieras a la vez. En la línea de tiempo, abajo, arrastra la ventana para elegir el período, por ejemplo dos horas desde las 16 h. Zoom: rueda del ratón o pellizco.</li>
    </ul>
    <h3>Cómo funciona, en pocas palabras</h3>
