@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T04:15:02.018747",
+  "exported_at": "2026-12-25T04:30:02.281491",
   "hours": 48,
   "total": 10575,
   "ok": 10292,
   "detections": [
-    {
-      "datetime": "2026-12-24T04:23:48",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.547,
-      "azimute": 166.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-24T04:27:15",
       "sci_name": "Thamnophilus doliatus",
@@ -116331,6 +116320,17 @@
       "name_pt": "Coruja-do-mato",
       "confidence": 0.589,
       "azimute": 160.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T04:21:21",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.579,
+      "azimute": 178.0,
       "azimute_std": 0.0,
       "quadrante": "S",
       "qualidade": "ok"
