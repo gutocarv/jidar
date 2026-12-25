@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T00:30:02.800375",
+  "exported_at": "2026-12-25T00:45:02.723613",
   "hours": 48,
-  "total": 10592,
-  "ok": 10309,
+  "total": 10595,
+  "ok": 10312,
   "detections": [
-    {
-      "datetime": "2026-12-24T00:28:54",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.473,
-      "azimute": 107.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-24T00:43:42",
       "sci_name": "Thamnophilus doliatus",
@@ -116517,6 +116506,50 @@
       "com_name": "Strix virgata",
       "name_pt": "Coruja-do-mato",
       "confidence": 0.601,
+      "azimute": 278.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T00:28:24",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.426,
+      "azimute": 277.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T00:29:03",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.613,
+      "azimute": 255.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T00:30:24",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.437,
+      "azimute": 275.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T00:35:27",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.597,
       "azimute": 278.0,
       "azimute_std": 0.0,
       "quadrante": "O",
