@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-24T23:45:02.155404",
+  "exported_at": "2026-12-25T00:00:02.037979",
   "hours": 48,
-  "total": 10589,
-  "ok": 10306,
+  "total": 10591,
+  "ok": 10308,
   "detections": [
     {
       "datetime": "2026-12-24T00:18:27",
@@ -116486,6 +116486,28 @@
       "confidence": 0.57,
       "azimute": 268.0,
       "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-24T23:47:21",
+      "sci_name": "Setopagis parvula",
+      "com_name": "Setopagis parvula",
+      "name_pt": "Bacurau-chintã",
+      "confidence": 0.406,
+      "azimute": 252.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-24T23:47:45",
+      "sci_name": "Pulsatrix koeniswaldiana",
+      "com_name": "Pulsatrix koeniswaldiana",
+      "name_pt": "Murucututu-de-barriga-amarela",
+      "confidence": 0.876,
+      "azimute": 266.4,
+      "azimute_std": 42.2,
       "quadrante": "O",
       "qualidade": "ok"
     }
