@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-26T19:45:01.880131",
+  "exported_at": "2026-12-26T20:00:02.326011",
   "hours": 48,
-  "total": 6739,
-  "ok": 6670,
+  "total": 6738,
+  "ok": 6669,
   "detections": [
-    {
-      "datetime": "2026-12-25T19:47:10",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.477,
-      "azimute": 270.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-25T20:08:40",
       "sci_name": "Nyctidromus albicollis",
