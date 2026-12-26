@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-26T03:00:02.330836",
+  "exported_at": "2026-12-26T03:15:02.000778",
   "hours": 48,
-  "total": 10665,
-  "ok": 10490,
+  "total": 10666,
+  "ok": 10491,
   "detections": [
     {
       "datetime": "2026-12-25T03:49:27",
@@ -117321,6 +117321,17 @@
       "name_pt": "Pula-pula",
       "confidence": 0.544,
       "azimute": 179.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-26T03:07:40",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.49,
+      "azimute": 182.0,
       "azimute_std": 0.0,
       "quadrante": "S",
       "qualidade": "ok"
