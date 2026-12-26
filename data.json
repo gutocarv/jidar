@@ -5,33 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T23:45:02.304734",
+  "exported_at": "2026-12-26T00:00:02.463686",
   "hours": 48,
-  "total": 10639,
-  "ok": 10464,
+  "total": 10637,
+  "ok": 10462,
   "detections": [
-    {
-      "datetime": "2026-12-24T23:47:21",
-      "sci_name": "Setopagis parvula",
-      "com_name": "Setopagis parvula",
-      "name_pt": "Bacurau-chintã",
-      "confidence": 0.406,
-      "azimute": 252.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T23:47:45",
-      "sci_name": "Pulsatrix koeniswaldiana",
-      "com_name": "Pulsatrix koeniswaldiana",
-      "name_pt": "Murucututu-de-barriga-amarela",
-      "confidence": 0.876,
-      "azimute": 266.4,
-      "azimute_std": 42.2,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-24T23:59:21",
       "sci_name": "Megascops choliba",
