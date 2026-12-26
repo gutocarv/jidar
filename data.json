@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-26T20:00:02.326011",
+  "exported_at": "2026-12-26T20:15:02.305268",
   "hours": 48,
-  "total": 6738,
-  "ok": 6669,
+  "total": 6737,
+  "ok": 6668,
   "detections": [
-    {
-      "datetime": "2026-12-25T20:08:40",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.44,
-      "azimute": 269.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-25T20:13:55",
       "sci_name": "Megascops choliba",
