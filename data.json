@@ -5,33 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T20:45:02.212621",
+  "exported_at": "2026-12-25T21:00:02.131588",
   "hours": 48,
-  "total": 10655,
-  "ok": 10480,
+  "total": 10656,
+  "ok": 10481,
   "detections": [
-    {
-      "datetime": "2026-12-24T20:41:51",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.496,
-      "azimute": 179.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T20:49:24",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.487,
-      "azimute": 180.4,
-      "azimute_std": 0.5,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-24T21:27:12",
       "sci_name": "Strix virgata",
@@ -117210,6 +117188,39 @@
       "com_name": "Megascops choliba",
       "name_pt": "Corujinha-do-mato",
       "confidence": 0.483,
+      "azimute": 276.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T20:41:58",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.419,
+      "azimute": 280.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T20:44:31",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.53,
+      "azimute": 281.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-25T20:47:58",
+      "sci_name": "Leptotila rufaxilla",
+      "com_name": "Leptotila rufaxilla",
+      "name_pt": "Juriti-de-testa-branca",
+      "confidence": 0.581,
       "azimute": 276.0,
       "azimute_std": 0.0,
       "quadrante": "O",
