@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-26T04:15:02.671807",
+  "exported_at": "2026-12-26T04:30:02.331662",
   "hours": 48,
-  "total": 10676,
-  "ok": 10501,
+  "total": 10675,
+  "ok": 10500,
   "detections": [
-    {
-      "datetime": "2026-12-25T04:21:21",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.579,
-      "azimute": 178.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-25T04:38:12",
       "sci_name": "Nyctidromus albicollis",
