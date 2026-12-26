@@ -5,88 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-25T22:15:02.292646",
+  "exported_at": "2026-12-25T22:30:02.739485",
   "hours": 48,
-  "total": 10660,
-  "ok": 10485,
+  "total": 10653,
+  "ok": 10478,
   "detections": [
-    {
-      "datetime": "2026-12-24T22:14:48",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.496,
-      "azimute": 252.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T22:14:54",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.404,
-      "azimute": 252.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T22:14:57",
-      "sci_name": "Nyctibius griseus",
-      "com_name": "Nyctibius griseus",
-      "name_pt": "Urutau",
-      "confidence": 0.475,
-      "azimute": 252.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T22:15:12",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.428,
-      "azimute": 253.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T22:15:36",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.406,
-      "azimute": 230.3,
-      "azimute_std": 35.8,
-      "quadrante": "SO",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T22:15:36",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.594,
-      "azimute": 230.3,
-      "azimute_std": 35.8,
-      "quadrante": "SO",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-24T22:15:39",
-      "sci_name": "Nyctibius griseus",
-      "com_name": "Nyctibius griseus",
-      "name_pt": "Urutau",
-      "confidence": 0.594,
-      "azimute": 253.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-24T22:30:15",
       "sci_name": "Pulsatrix koeniswaldiana",
