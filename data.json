@@ -5,33 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-26T01:45:01.750882",
+  "exported_at": "2026-12-26T02:00:02.833821",
   "hours": 48,
-  "total": 10637,
-  "ok": 10462,
+  "total": 10641,
+  "ok": 10466,
   "detections": [
-    {
-      "datetime": "2026-12-25T01:45:30",
-      "sci_name": "Nyctibius griseus",
-      "com_name": "Nyctibius griseus",
-      "name_pt": "Urutau",
-      "confidence": 0.459,
-      "azimute": 166.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-25T01:47:24",
-      "sci_name": "Nyctibius griseus",
-      "com_name": "Nyctibius griseus",
-      "name_pt": "Urutau",
-      "confidence": 0.54,
-      "azimute": 164.3,
-      "azimute_std": 0.5,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-25T02:01:09",
       "sci_name": "Pulsatrix koeniswaldiana",
@@ -117013,6 +116991,72 @@
       "name_pt": "Coruja-do-mato",
       "confidence": 0.492,
       "azimute": 271.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-26T01:42:58",
+      "sci_name": "Basileuterus culicivorus",
+      "com_name": "Basileuterus culicivorus",
+      "name_pt": "Pula-pula",
+      "confidence": 0.751,
+      "azimute": 268.7,
+      "azimute_std": 0.5,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-26T01:46:13",
+      "sci_name": "Hydropsalis torquata",
+      "com_name": "Hydropsalis torquata",
+      "name_pt": "Bacurau-tesoura",
+      "confidence": 0.466,
+      "azimute": 88.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-26T01:48:28",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.43,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-26T01:54:34",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.948,
+      "azimute": 269.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-26T01:54:40",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.644,
+      "azimute": 269.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-26T01:54:43",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.435,
+      "azimute": 269.0,
       "azimute_std": 0.0,
       "quadrante": "O",
       "qualidade": "ok"
