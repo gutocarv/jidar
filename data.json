@@ -5,44 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-26T19:30:02.572943",
+  "exported_at": "2026-12-26T19:45:01.880131",
   "hours": 48,
-  "total": 6741,
-  "ok": 6672,
+  "total": 6739,
+  "ok": 6670,
   "detections": [
-    {
-      "datetime": "2026-12-25T19:28:01",
-      "sci_name": "Ramphastos toco",
-      "com_name": "Ramphastos toco",
-      "name_pt": "Tucanuçu",
-      "confidence": 0.513,
-      "azimute": 268.3,
-      "azimute_std": 0.5,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-25T19:28:22",
-      "sci_name": "Cacicus haemorrhous",
-      "com_name": "Cacicus haemorrhous",
-      "name_pt": "Guaxe",
-      "confidence": 0.634,
-      "azimute": 269.3,
-      "azimute_std": 0.5,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-25T19:38:52",
-      "sci_name": "Ramphastos toco",
-      "com_name": "Ramphastos toco",
-      "name_pt": "Tucanuçu",
-      "confidence": 0.767,
-      "azimute": 275.2,
-      "azimute_std": 0.4,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-25T19:47:10",
       "sci_name": "Strix virgata",
@@ -74159,6 +74126,17 @@
       "azimute": 90.0,
       "azimute_std": 0.0,
       "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-26T19:32:37",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.756,
+      "azimute": 217.0,
+      "azimute_std": 0.0,
+      "quadrante": "SO",
       "qualidade": "ok"
     }
   ]
