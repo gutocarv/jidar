@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-27T00:15:01.978826",
+  "exported_at": "2026-12-27T00:30:02.141119",
   "hours": 48,
-  "total": 6739,
-  "ok": 6670,
+  "total": 6740,
+  "ok": 6671,
   "detections": [
     {
       "datetime": "2026-12-26T00:25:16",
@@ -74137,6 +74137,17 @@
       "azimute": 157.0,
       "azimute_std": 0.0,
       "quadrante": "SE",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-27T00:21:23",
+      "sci_name": "Nyctidromus albicollis",
+      "com_name": "Nyctidromus albicollis",
+      "name_pt": "Bacurau",
+      "confidence": 0.47,
+      "azimute": 160.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
       "qualidade": "ok"
     }
   ]
