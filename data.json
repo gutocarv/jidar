@@ -5,44 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-26T20:45:02.197372",
+  "exported_at": "2026-12-26T21:00:02.106858",
   "hours": 48,
-  "total": 6738,
-  "ok": 6669,
+  "total": 6735,
+  "ok": 6666,
   "detections": [
-    {
-      "datetime": "2026-12-25T20:41:58",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.419,
-      "azimute": 280.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-25T20:44:31",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.53,
-      "azimute": 281.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-25T20:47:58",
-      "sci_name": "Leptotila rufaxilla",
-      "com_name": "Leptotila rufaxilla",
-      "name_pt": "Juriti-de-testa-branca",
-      "confidence": 0.581,
-      "azimute": 276.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-25T20:55:37",
       "sci_name": "Strix virgata",
