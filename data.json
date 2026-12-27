@@ -5,33 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-27T04:30:01.980218",
+  "exported_at": "2026-12-27T04:45:01.936528",
   "hours": 48,
-  "total": 6697,
-  "ok": 6627,
+  "total": 6696,
+  "ok": 6626,
   "detections": [
-    {
-      "datetime": "2026-12-26T04:27:04",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.454,
-      "azimute": 252.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T04:28:34",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.955,
-      "azimute": 252.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-26T04:47:34",
       "sci_name": "Lurocalis semitorquatus",
@@ -73673,6 +73651,17 @@
       "name_pt": "Bacurau-tesoura",
       "confidence": 0.796,
       "azimute": 178.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-27T04:37:17",
+      "sci_name": "Micrastur semitorquatus",
+      "com_name": "Micrastur semitorquatus",
+      "name_pt": "Falcão-relógio",
+      "confidence": 0.665,
+      "azimute": 166.0,
       "azimute_std": 0.0,
       "quadrante": "S",
       "qualidade": "ok"
