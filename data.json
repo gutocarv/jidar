@@ -5,121 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-27T18:00:01.949232",
+  "exported_at": "2026-12-27T18:15:02.187907",
   "hours": 48,
-  "total": 8501,
-  "ok": 8257,
+  "total": 8497,
+  "ok": 8253,
   "detections": [
-    {
-      "datetime": "2026-12-26T17:58:31",
-      "sci_name": "Leptopogon amaurocephalus",
-      "com_name": "Leptopogon amaurocephalus",
-      "name_pt": "Cabeçudo",
-      "confidence": 0.449,
-      "azimute": 160.3,
-      "azimute_std": 4.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T18:00:04",
-      "sci_name": "Cyclarhis gujanensis",
-      "com_name": "Cyclarhis gujanensis",
-      "name_pt": "Pitiguari",
-      "confidence": 0.404,
-      "azimute": 159.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T18:00:16",
-      "sci_name": "Herpsilochmus rufimarginatus",
-      "com_name": "Herpsilochmus rufimarginatus",
-      "name_pt": "Chorozinho-de-asa-vermelha",
-      "confidence": 0.645,
-      "azimute": 159.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T18:00:25",
-      "sci_name": "Herpsilochmus rufimarginatus",
-      "com_name": "Herpsilochmus rufimarginatus",
-      "name_pt": "Chorozinho-de-asa-vermelha",
-      "confidence": 0.589,
-      "azimute": 159.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T18:00:34",
-      "sci_name": "Conopophaga lineata",
-      "com_name": "Conopophaga lineata",
-      "name_pt": "Chupa-dente",
-      "confidence": 0.785,
-      "azimute": 159.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T18:02:55",
-      "sci_name": "Leptopogon amaurocephalus",
-      "com_name": "Leptopogon amaurocephalus",
-      "name_pt": "Cabeçudo",
-      "confidence": 0.941,
-      "azimute": 183.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T18:06:58",
-      "sci_name": "Basileuterus culicivorus",
-      "com_name": "Basileuterus culicivorus",
-      "name_pt": "Pula-pula",
-      "confidence": 0.691,
-      "azimute": 178.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T18:07:16",
-      "sci_name": "Basileuterus culicivorus",
-      "com_name": "Basileuterus culicivorus",
-      "name_pt": "Pula-pula",
-      "confidence": 0.727,
-      "azimute": 217.0,
-      "azimute_std": 0.0,
-      "quadrante": "SO",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T18:07:28",
-      "sci_name": "Basileuterus culicivorus",
-      "com_name": "Basileuterus culicivorus",
-      "name_pt": "Pula-pula",
-      "confidence": 0.543,
-      "azimute": 217.0,
-      "azimute_std": 0.0,
-      "quadrante": "SO",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T18:08:19",
-      "sci_name": "Basileuterus culicivorus",
-      "com_name": "Basileuterus culicivorus",
-      "name_pt": "Pula-pula",
-      "confidence": 0.557,
-      "azimute": 217.0,
-      "azimute_std": 0.0,
-      "quadrante": "SO",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-26T18:15:52",
       "sci_name": "Turdus rufiventris",
@@ -93519,6 +93409,72 @@
       "azimute": 47.0,
       "azimute_std": 0.0,
       "quadrante": "NE",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-27T17:57:14",
+      "sci_name": "Volatinia jacarina",
+      "com_name": "Volatinia jacarina",
+      "name_pt": "Tiziu",
+      "confidence": 0.549,
+      "azimute": 37.0,
+      "azimute_std": 0.0,
+      "quadrante": "NE",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-27T17:58:02",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.517,
+      "azimute": 37.0,
+      "azimute_std": 0.0,
+      "quadrante": "NE",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-27T18:00:05",
+      "sci_name": "Conopophaga lineata",
+      "com_name": "Conopophaga lineata",
+      "name_pt": "Chupa-dente",
+      "confidence": 0.529,
+      "azimute": 20.8,
+      "azimute_std": 6.2,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-27T18:00:50",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.508,
+      "azimute": 14.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-27T18:01:14",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.8,
+      "azimute": 14.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-27T18:01:14",
+      "sci_name": "Sittasomus griseicapillus",
+      "com_name": "Sittasomus griseicapillus",
+      "name_pt": "Arapaçu-verde",
+      "confidence": 0.846,
+      "azimute": 14.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
       "qualidade": "ok"
     }
   ]
