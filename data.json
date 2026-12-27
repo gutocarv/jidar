@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-26T22:30:01.991173",
+  "exported_at": "2026-12-26T22:45:01.746014",
   "hours": 48,
   "total": 6732,
   "ok": 6663,
   "detections": [
-    {
-      "datetime": "2026-12-25T22:39:34",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.714,
-      "azimute": 269.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-25T23:15:43",
       "sci_name": "Lurocalis semitorquatus",
@@ -74060,6 +74049,17 @@
       "azimute": 91.0,
       "azimute_std": 0.0,
       "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-26T22:33:32",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.576,
+      "azimute": 254.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
       "qualidade": "ok"
     }
   ]
