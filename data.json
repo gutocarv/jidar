@@ -5,110 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-27T19:15:02.757556",
+  "exported_at": "2026-12-27T19:30:02.760941",
   "hours": 48,
-  "total": 8463,
-  "ok": 8219,
+  "total": 8454,
+  "ok": 8210,
   "detections": [
-    {
-      "datetime": "2026-12-26T19:15:55",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.478,
-      "azimute": 179.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T19:18:34",
-      "sci_name": "Micrastur semitorquatus",
-      "com_name": "Micrastur semitorquatus",
-      "name_pt": "Falcão-relógio",
-      "confidence": 0.893,
-      "azimute": 179.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T19:18:52",
-      "sci_name": "Micrastur semitorquatus",
-      "com_name": "Micrastur semitorquatus",
-      "name_pt": "Falcão-relógio",
-      "confidence": 0.862,
-      "azimute": 179.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T19:18:55",
-      "sci_name": "Micrastur semitorquatus",
-      "com_name": "Micrastur semitorquatus",
-      "name_pt": "Falcão-relógio",
-      "confidence": 0.611,
-      "azimute": 179.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T19:19:58",
-      "sci_name": "Micrastur semitorquatus",
-      "com_name": "Micrastur semitorquatus",
-      "name_pt": "Falcão-relógio",
-      "confidence": 0.81,
-      "azimute": 88.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T19:20:28",
-      "sci_name": "Micrastur semitorquatus",
-      "com_name": "Micrastur semitorquatus",
-      "name_pt": "Falcão-relógio",
-      "confidence": 0.444,
-      "azimute": 90.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T19:21:01",
-      "sci_name": "Micrastur semitorquatus",
-      "com_name": "Micrastur semitorquatus",
-      "name_pt": "Falcão-relógio",
-      "confidence": 0.517,
-      "azimute": 90.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T19:21:19",
-      "sci_name": "Micrastur semitorquatus",
-      "com_name": "Micrastur semitorquatus",
-      "name_pt": "Falcão-relógio",
-      "confidence": 0.513,
-      "azimute": 90.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T19:21:28",
-      "sci_name": "Micrastur semitorquatus",
-      "com_name": "Micrastur semitorquatus",
-      "name_pt": "Falcão-relógio",
-      "confidence": 0.615,
-      "azimute": 90.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-26T19:32:37",
       "sci_name": "Strix virgata",
