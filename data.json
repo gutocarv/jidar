@@ -5,33 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-27T21:30:02.691030",
+  "exported_at": "2026-12-27T21:45:02.344328",
   "hours": 48,
-  "total": 8451,
-  "ok": 8207,
+  "total": 8449,
+  "ok": 8205,
   "detections": [
-    {
-      "datetime": "2026-12-26T21:26:23",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.495,
-      "azimute": 178.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-26T21:30:05",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.66,
-      "azimute": 178.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-26T21:49:07",
       "sci_name": "Strix virgata",
