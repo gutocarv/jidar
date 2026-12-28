@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-28T03:15:02.221681",
+  "exported_at": "2026-12-28T03:30:02.398102",
   "hours": 48,
-  "total": 8441,
-  "ok": 8197,
+  "total": 8440,
+  "ok": 8196,
   "detections": [
-    {
-      "datetime": "2026-12-27T03:14:14",
-      "sci_name": "Hydropsalis torquata",
-      "com_name": "Hydropsalis torquata",
-      "name_pt": "Bacurau-tesoura",
-      "confidence": 0.796,
-      "azimute": 178.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-27T04:37:17",
       "sci_name": "Micrastur semitorquatus",
