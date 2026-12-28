@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-28T04:30:02.272507",
+  "exported_at": "2026-12-28T04:45:02.375864",
   "hours": 48,
-  "total": 8443,
-  "ok": 8199,
+  "total": 8442,
+  "ok": 8198,
   "detections": [
-    {
-      "datetime": "2026-12-27T04:37:17",
-      "sci_name": "Micrastur semitorquatus",
-      "com_name": "Micrastur semitorquatus",
-      "name_pt": "Falcão-relógio",
-      "confidence": 0.665,
-      "azimute": 166.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-27T04:41:50",
       "sci_name": "Penelope obscura",
