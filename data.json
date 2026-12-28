@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-28T01:45:02.596714",
+  "exported_at": "2026-12-28T02:00:02.730744",
   "hours": 48,
   "total": 8432,
   "ok": 8188,
   "detections": [
-    {
-      "datetime": "2026-12-27T01:41:20",
-      "sci_name": "Strix hylophila",
-      "com_name": "Strix hylophila",
-      "name_pt": "Coruja-listrada",
-      "confidence": 0.678,
-      "azimute": 240.0,
-      "azimute_std": 0.0,
-      "quadrante": "SO",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-27T02:36:20",
       "sci_name": "Strix virgata",
@@ -92760,6 +92749,17 @@
       "azimute": 166.0,
       "azimute_std": 0.0,
       "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T01:43:02",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.404,
+      "azimute": 339.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
       "qualidade": "ok"
     }
   ]
