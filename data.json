@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-28T03:45:02.371619",
+  "exported_at": "2026-12-28T04:00:02.429789",
   "hours": 48,
-  "total": 8441,
-  "ok": 8197,
+  "total": 8442,
+  "ok": 8198,
   "detections": [
     {
       "datetime": "2026-12-27T04:37:17",
@@ -92857,6 +92857,17 @@
       "name_pt": "Coruja-do-mato",
       "confidence": 0.551,
       "azimute": 359.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T03:45:14",
+      "sci_name": "Nyctibius griseus",
+      "com_name": "Nyctibius griseus",
+      "name_pt": "Urutau",
+      "confidence": 0.506,
+      "azimute": 343.0,
       "azimute_std": 0.0,
       "quadrante": "N",
       "qualidade": "ok"
