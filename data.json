@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-28T19:30:02.254805",
+  "exported_at": "2026-12-28T19:45:02.915491",
   "hours": 48,
-  "total": 8499,
-  "ok": 8431,
+  "total": 8509,
+  "ok": 8441,
   "detections": [
     {
       "datetime": "2026-12-27T21:08:56",
@@ -93495,6 +93495,116 @@
       "name_pt": "Tuju",
       "confidence": 0.462,
       "azimute": 254.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T19:29:33",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.407,
+      "azimute": 253.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T19:29:36",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.782,
+      "azimute": 252.5,
+      "azimute_std": 0.5,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T19:32:09",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.888,
+      "azimute": 252.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T19:32:48",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.834,
+      "azimute": 252.2,
+      "azimute_std": 0.4,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T19:33:00",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.42,
+      "azimute": 252.8,
+      "azimute_std": 0.4,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T19:33:18",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.886,
+      "azimute": 252.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T19:33:45",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.785,
+      "azimute": 250.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T19:34:18",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.851,
+      "azimute": 252.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T19:35:09",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.832,
+      "azimute": 252.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T19:35:21",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.648,
+      "azimute": 253.0,
       "azimute_std": 0.0,
       "quadrante": "O",
       "qualidade": "ok"
