@@ -5,121 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-29T19:30:02.929317",
+  "exported_at": "2026-12-29T19:45:02.816389",
   "hours": 48,
-  "total": 8700,
-  "ok": 8625,
+  "total": 8696,
+  "ok": 8621,
   "detections": [
-    {
-      "datetime": "2026-12-28T19:29:33",
-      "sci_name": "Lurocalis semitorquatus",
-      "com_name": "Lurocalis semitorquatus",
-      "name_pt": "Tuju",
-      "confidence": 0.407,
-      "azimute": 253.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T19:29:36",
-      "sci_name": "Lurocalis semitorquatus",
-      "com_name": "Lurocalis semitorquatus",
-      "name_pt": "Tuju",
-      "confidence": 0.782,
-      "azimute": 252.5,
-      "azimute_std": 0.5,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T19:32:09",
-      "sci_name": "Lurocalis semitorquatus",
-      "com_name": "Lurocalis semitorquatus",
-      "name_pt": "Tuju",
-      "confidence": 0.888,
-      "azimute": 252.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T19:32:48",
-      "sci_name": "Lurocalis semitorquatus",
-      "com_name": "Lurocalis semitorquatus",
-      "name_pt": "Tuju",
-      "confidence": 0.834,
-      "azimute": 252.2,
-      "azimute_std": 0.4,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T19:33:00",
-      "sci_name": "Lurocalis semitorquatus",
-      "com_name": "Lurocalis semitorquatus",
-      "name_pt": "Tuju",
-      "confidence": 0.42,
-      "azimute": 252.8,
-      "azimute_std": 0.4,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T19:33:18",
-      "sci_name": "Lurocalis semitorquatus",
-      "com_name": "Lurocalis semitorquatus",
-      "name_pt": "Tuju",
-      "confidence": 0.886,
-      "azimute": 252.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T19:33:45",
-      "sci_name": "Lurocalis semitorquatus",
-      "com_name": "Lurocalis semitorquatus",
-      "name_pt": "Tuju",
-      "confidence": 0.785,
-      "azimute": 250.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T19:34:18",
-      "sci_name": "Lurocalis semitorquatus",
-      "com_name": "Lurocalis semitorquatus",
-      "name_pt": "Tuju",
-      "confidence": 0.851,
-      "azimute": 252.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T19:35:09",
-      "sci_name": "Lurocalis semitorquatus",
-      "com_name": "Lurocalis semitorquatus",
-      "name_pt": "Tuju",
-      "confidence": 0.832,
-      "azimute": 252.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T19:35:21",
-      "sci_name": "Lurocalis semitorquatus",
-      "com_name": "Lurocalis semitorquatus",
-      "name_pt": "Tuju",
-      "confidence": 0.648,
-      "azimute": 253.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-28T19:46:54",
       "sci_name": "Nyctidromus albicollis",
@@ -95708,6 +95598,72 @@
       "azimute": 73.0,
       "azimute_std": 0.0,
       "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T19:28:51",
+      "sci_name": "Nyctidromus albicollis",
+      "com_name": "Nyctidromus albicollis",
+      "name_pt": "Bacurau",
+      "confidence": 0.537,
+      "azimute": 4.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T19:31:33",
+      "sci_name": "Nyctidromus albicollis",
+      "com_name": "Nyctidromus albicollis",
+      "name_pt": "Bacurau",
+      "confidence": 0.61,
+      "azimute": 2.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T19:32:03",
+      "sci_name": "Nyctidromus albicollis",
+      "com_name": "Nyctidromus albicollis",
+      "name_pt": "Bacurau",
+      "confidence": 0.551,
+      "azimute": 2.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T19:32:18",
+      "sci_name": "Nyctidromus albicollis",
+      "com_name": "Nyctidromus albicollis",
+      "name_pt": "Bacurau",
+      "confidence": 0.755,
+      "azimute": 2.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T19:33:15",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.47,
+      "azimute": 2.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T19:36:39",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.449,
+      "azimute": 2.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
       "qualidade": "ok"
     }
   ]
