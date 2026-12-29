@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-29T03:15:02.571718",
+  "exported_at": "2026-12-29T03:30:02.796977",
   "hours": 48,
-  "total": 8523,
-  "ok": 8456,
+  "total": 8525,
+  "ok": 8458,
   "detections": [
     {
       "datetime": "2026-12-28T03:38:08",
@@ -93759,6 +93759,28 @@
       "name_pt": "Coruja-do-mato",
       "confidence": 0.452,
       "azimute": 178.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T03:15:00",
+      "sci_name": "Troglodytes musculus",
+      "com_name": "Troglodytes musculus",
+      "name_pt": "Corruíra",
+      "confidence": 0.508,
+      "azimute": 181.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T03:15:57",
+      "sci_name": "Troglodytes musculus",
+      "com_name": "Troglodytes musculus",
+      "name_pt": "Corruíra",
+      "confidence": 0.465,
+      "azimute": 181.0,
       "azimute_std": 0.0,
       "quadrante": "S",
       "qualidade": "ok"
