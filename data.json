@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-29T00:15:02.779085",
+  "exported_at": "2026-12-29T00:30:02.107440",
   "hours": 48,
-  "total": 8524,
-  "ok": 8456,
+  "total": 8525,
+  "ok": 8457,
   "detections": [
     {
       "datetime": "2026-12-28T01:17:56",
@@ -93770,6 +93770,17 @@
       "name_pt": "Coruja-do-mato",
       "confidence": 0.516,
       "azimute": 94.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T00:15:15",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.639,
+      "azimute": 88.0,
       "azimute_std": 0.0,
       "quadrante": "L",
       "qualidade": "ok"
