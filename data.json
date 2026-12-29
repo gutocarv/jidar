@@ -5,110 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-29T20:15:02.647226",
+  "exported_at": "2026-12-29T20:30:02.575119",
   "hours": 48,
-  "total": 8707,
-  "ok": 8630,
+  "total": 8706,
+  "ok": 8629,
   "detections": [
-    {
-      "datetime": "2026-12-28T20:17:36",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.549,
-      "azimute": 172.6,
-      "azimute_std": 4.4,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T20:18:33",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.437,
-      "azimute": 179.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T20:18:51",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.801,
-      "azimute": 168.2,
-      "azimute_std": 0.4,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T20:19:09",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.843,
-      "azimute": 169.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T20:19:27",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.832,
-      "azimute": 176.5,
-      "azimute_std": 0.5,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T20:19:36",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.862,
-      "azimute": 175.7,
-      "azimute_std": 0.9,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T20:19:54",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.553,
-      "azimute": 175.3,
-      "azimute_std": 0.7,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T20:20:18",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.84,
-      "azimute": 174.3,
-      "azimute_std": 3.8,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T20:20:27",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.517,
-      "azimute": 174.2,
-      "azimute_std": 0.4,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-28T22:06:15",
       "sci_name": "Strix virgata",
@@ -95785,6 +95686,94 @@
       "azimute": 165.7,
       "azimute_std": 0.7,
       "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T20:11:10",
+      "sci_name": "Penelope superciliaris",
+      "com_name": "Penelope superciliaris",
+      "name_pt": "Jacupemba",
+      "confidence": 0.454,
+      "azimute": 168.0,
+      "azimute_std": 4.5,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T20:11:22",
+      "sci_name": "Boana faber",
+      "com_name": "Boana faber",
+      "name_pt": "Blacksmith Tree Frog",
+      "confidence": 0.501,
+      "azimute": 155.6,
+      "azimute_std": 27.5,
+      "quadrante": "SE",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T20:11:31",
+      "sci_name": "Boana faber",
+      "com_name": "Boana faber",
+      "name_pt": "Blacksmith Tree Frog",
+      "confidence": 0.568,
+      "azimute": 165.3,
+      "azimute_std": 0.7,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T20:14:52",
+      "sci_name": "Boana faber",
+      "com_name": "Boana faber",
+      "name_pt": "Blacksmith Tree Frog",
+      "confidence": 0.586,
+      "azimute": 165.3,
+      "azimute_std": 0.9,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T20:15:58",
+      "sci_name": "Boana faber",
+      "com_name": "Boana faber",
+      "name_pt": "Blacksmith Tree Frog",
+      "confidence": 0.462,
+      "azimute": 165.8,
+      "azimute_std": 0.4,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T20:16:01",
+      "sci_name": "Boana faber",
+      "com_name": "Boana faber",
+      "name_pt": "Blacksmith Tree Frog",
+      "confidence": 0.465,
+      "azimute": 165.8,
+      "azimute_std": 0.4,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T20:16:28",
+      "sci_name": "Boana faber",
+      "com_name": "Boana faber",
+      "name_pt": "Blacksmith Tree Frog",
+      "confidence": 0.413,
+      "azimute": 166.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T20:16:55",
+      "sci_name": "Boana faber",
+      "com_name": "Boana faber",
+      "name_pt": "Blacksmith Tree Frog",
+      "confidence": 0.683,
+      "azimute": 155.3,
+      "azimute_std": 28.1,
+      "quadrante": "SE",
       "qualidade": "ok"
     }
   ]
