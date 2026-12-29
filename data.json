@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-29T03:45:02.734605",
+  "exported_at": "2026-12-29T04:00:02.037065",
   "hours": 48,
-  "total": 8525,
-  "ok": 8458,
+  "total": 8527,
+  "ok": 8460,
   "detections": [
-    {
-      "datetime": "2026-12-28T03:45:14",
-      "sci_name": "Nyctibius griseus",
-      "com_name": "Nyctibius griseus",
-      "name_pt": "Urutau",
-      "confidence": 0.506,
-      "azimute": 343.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-28T04:17:29",
       "sci_name": "Strix virgata",
@@ -93782,6 +93771,39 @@
       "confidence": 0.492,
       "azimute": 170.3,
       "azimute_std": 6.1,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T03:41:27",
+      "sci_name": "Troglodytes musculus",
+      "com_name": "Troglodytes musculus",
+      "name_pt": "Corruíra",
+      "confidence": 0.694,
+      "azimute": 179.4,
+      "azimute_std": 0.5,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T03:46:54",
+      "sci_name": "Basileuterus culicivorus",
+      "com_name": "Basileuterus culicivorus",
+      "name_pt": "Pula-pula",
+      "confidence": 0.514,
+      "azimute": 178.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T03:52:39",
+      "sci_name": "Nyctidromus albicollis",
+      "com_name": "Nyctidromus albicollis",
+      "name_pt": "Bacurau",
+      "confidence": 0.423,
+      "azimute": 166.0,
+      "azimute_std": 0.0,
       "quadrante": "S",
       "qualidade": "ok"
     }
