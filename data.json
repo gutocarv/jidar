@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-28T23:00:02.529832",
+  "exported_at": "2026-12-28T23:15:02.371688",
   "hours": 48,
-  "total": 8517,
-  "ok": 8449,
+  "total": 8518,
+  "ok": 8450,
   "detections": [
-    {
-      "datetime": "2026-12-27T23:00:50",
-      "sci_name": "Campephilus robustus",
-      "com_name": "Campephilus robustus",
-      "name_pt": "Pica-pau-rei",
-      "confidence": 0.423,
-      "azimute": 37.0,
-      "azimute_std": 0.0,
-      "quadrante": "NE",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-28T00:03:53",
       "sci_name": "Strix virgata",
@@ -93695,6 +93684,28 @@
       "azimute": 73.0,
       "azimute_std": 0.0,
       "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T22:58:33",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.467,
+      "azimute": 180.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-28T23:07:48",
+      "sci_name": "Strix hylophila",
+      "com_name": "Strix hylophila",
+      "name_pt": "Coruja-listrada",
+      "confidence": 0.703,
+      "azimute": 182.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
       "qualidade": "ok"
     }
   ]
