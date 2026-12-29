@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-29T03:30:02.796977",
+  "exported_at": "2026-12-29T03:45:02.734605",
   "hours": 48,
   "total": 8525,
   "ok": 8458,
   "detections": [
-    {
-      "datetime": "2026-12-28T03:38:08",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.551,
-      "azimute": 359.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-28T03:45:14",
       "sci_name": "Nyctibius griseus",
@@ -93782,6 +93771,17 @@
       "confidence": 0.465,
       "azimute": 181.0,
       "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T03:27:24",
+      "sci_name": "Chloroceryle amazona",
+      "com_name": "Chloroceryle amazona",
+      "name_pt": "Martim-pescador-verde",
+      "confidence": 0.492,
+      "azimute": 170.3,
+      "azimute_std": 6.1,
       "quadrante": "S",
       "qualidade": "ok"
     }
