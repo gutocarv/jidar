@@ -5,99 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-30T20:15:02.969882",
+  "exported_at": "2026-12-30T20:30:02.955989",
   "hours": 48,
-  "total": 9279,
-  "ok": 9212,
+  "total": 9271,
+  "ok": 9204,
   "detections": [
-    {
-      "datetime": "2026-12-29T20:11:10",
-      "sci_name": "Penelope superciliaris",
-      "com_name": "Penelope superciliaris",
-      "name_pt": "Jacupemba",
-      "confidence": 0.454,
-      "azimute": 168.0,
-      "azimute_std": 4.5,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-29T20:11:22",
-      "sci_name": "Boana faber",
-      "com_name": "Boana faber",
-      "name_pt": "Blacksmith Tree Frog",
-      "confidence": 0.501,
-      "azimute": 155.6,
-      "azimute_std": 27.5,
-      "quadrante": "SE",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-29T20:11:31",
-      "sci_name": "Boana faber",
-      "com_name": "Boana faber",
-      "name_pt": "Blacksmith Tree Frog",
-      "confidence": 0.568,
-      "azimute": 165.3,
-      "azimute_std": 0.7,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-29T20:14:52",
-      "sci_name": "Boana faber",
-      "com_name": "Boana faber",
-      "name_pt": "Blacksmith Tree Frog",
-      "confidence": 0.586,
-      "azimute": 165.3,
-      "azimute_std": 0.9,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-29T20:15:58",
-      "sci_name": "Boana faber",
-      "com_name": "Boana faber",
-      "name_pt": "Blacksmith Tree Frog",
-      "confidence": 0.462,
-      "azimute": 165.8,
-      "azimute_std": 0.4,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-29T20:16:01",
-      "sci_name": "Boana faber",
-      "com_name": "Boana faber",
-      "name_pt": "Blacksmith Tree Frog",
-      "confidence": 0.465,
-      "azimute": 165.8,
-      "azimute_std": 0.4,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-29T20:16:28",
-      "sci_name": "Boana faber",
-      "com_name": "Boana faber",
-      "name_pt": "Blacksmith Tree Frog",
-      "confidence": 0.413,
-      "azimute": 166.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-29T20:16:55",
-      "sci_name": "Boana faber",
-      "com_name": "Boana faber",
-      "name_pt": "Blacksmith Tree Frog",
-      "confidence": 0.683,
-      "azimute": 155.3,
-      "azimute_std": 28.1,
-      "quadrante": "SE",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-29T20:30:43",
       "sci_name": "Nyctidromus albicollis",
