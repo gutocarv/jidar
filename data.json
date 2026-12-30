@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-29T22:15:02.224358",
+  "exported_at": "2026-12-29T22:30:02.301807",
   "hours": 48,
-  "total": 8717,
-  "ok": 8640,
+  "total": 8718,
+  "ok": 8641,
   "detections": [
     {
       "datetime": "2026-12-28T22:38:18",
@@ -95892,6 +95892,17 @@
       "com_name": "Vireo chivi",
       "name_pt": "Juruviara",
       "confidence": 0.439,
+      "azimute": 166.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-29T22:20:13",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.414,
       "azimute": 166.0,
       "azimute_std": 0.0,
       "quadrante": "S",
