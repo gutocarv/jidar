@@ -5,77 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-29T23:15:02.416626",
+  "exported_at": "2026-12-29T23:30:02.150059",
   "hours": 48,
-  "total": 8721,
-  "ok": 8644,
+  "total": 8715,
+  "ok": 8638,
   "detections": [
-    {
-      "datetime": "2026-12-28T23:17:06",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.527,
-      "azimute": 89.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T23:21:51",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.407,
-      "azimute": 90.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T23:22:27",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.619,
-      "azimute": 90.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T23:22:42",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.409,
-      "azimute": 90.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T23:22:45",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.422,
-      "azimute": 90.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-28T23:23:27",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.483,
-      "azimute": 90.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-28T23:44:42",
       "sci_name": "Strix virgata",
