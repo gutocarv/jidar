@@ -7,6 +7,8 @@ A species detector (BirdNET) tells you *who* is singing; a 4-channel microphone 
 
 🗺️ **Live map (Serra do Japi station, Brazil):** https://gutocarv.github.io/jidar/
 
+🎼 **Ornitotrópio, Concerto para Vireo & Reich:** the same songs as music, each bird a voice (use headphones): https://gutocarv.github.io/jidar/ornitotropio.html
+
 <!-- optional: add a screenshot here, e.g. docs/map.png -->
 
 ---

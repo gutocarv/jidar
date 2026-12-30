@@ -7,6 +7,8 @@ Um detector de espécies (BirdNET) diz *quem* canta; um microfone de 4 canais (R
 
 🗺️ **Mapa ao vivo (estação Serra do Japi, SP):** https://gutocarv.github.io/jidar/
 
+🎼 **Ornitotrópio, Concerto para Vireo & Reich:** os mesmos cantos em forma de música, com cada ave como uma voz (use fones): https://gutocarv.github.io/jidar/ornitotropio.html
+
 <!-- opcional: coloque aqui uma captura de tela do mapa, ex.: docs/mapa.png -->
 
 ---

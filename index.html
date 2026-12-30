@@ -26,6 +26,7 @@ header a{font-size:11px;color:var(--mut);text-decoration:none;opacity:.6}
 #zoom-ctl button:hover{background:var(--card-h)}
 #hint{position:absolute;left:10px;top:10px;font-size:11px;color:rgba(var(--inkrgb),.3);pointer-events:none}
 #viz-ctl{position:absolute;left:10px;top:30px;display:flex;gap:4px}
+#viz-ctl a.btn{text-decoration:none;margin-left:8px;display:inline-flex;align-items:center}
 #empty{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:var(--mut);font-size:13px;pointer-events:none;text-align:center;padding:2rem}
 #tooltip{position:fixed;background:var(--card);border:.5px solid rgba(var(--inkrgb),.15);border-radius:6px;padding:8px 10px;font-size:12px;pointer-events:none;display:none;z-index:100;line-height:1.7;min-width:160px}
 .tt-name{font-weight:500;margin-bottom:2px}.tt-sci{color:var(--mut);font-style:italic;font-size:11px}.tt-row{color:var(--mut)}
@@ -118,6 +119,7 @@ header a{font-size:11px;color:var(--mut);text-decoration:none;opacity:.6}
   <div id="viz-ctl" role="group" aria-label="forma de mostrar os cantos">
     <button class="btn" data-v="violin" title="distribuição das direções, um anel por espécie">violinos</button>
     <button class="btn" data-v="dots" title="um ponto por canto">pontos</button>
+    <a class="btn" id="orn-link" href="ornitotropio.html" title="ouvir estes cantos como música: Ornitotrópio">♪ ornitotrópio</a>
   </div>
   <div id="zoom-ctl">
     <button id="z-in" title="aproximar">+</button>
