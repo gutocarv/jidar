@@ -5,44 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-30T03:45:02.553633",
+  "exported_at": "2026-12-30T04:00:02.688140",
   "hours": 48,
-  "total": 8760,
-  "ok": 8683,
+  "total": 8758,
+  "ok": 8681,
   "detections": [
-    {
-      "datetime": "2026-12-29T03:41:27",
-      "sci_name": "Troglodytes musculus",
-      "com_name": "Troglodytes musculus",
-      "name_pt": "Corruíra",
-      "confidence": 0.694,
-      "azimute": 179.4,
-      "azimute_std": 0.5,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-29T03:46:54",
-      "sci_name": "Basileuterus culicivorus",
-      "com_name": "Basileuterus culicivorus",
-      "name_pt": "Pula-pula",
-      "confidence": 0.514,
-      "azimute": 178.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-29T03:52:39",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.423,
-      "azimute": 166.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-29T04:29:03",
       "sci_name": "Micrastur semitorquatus",
@@ -96366,6 +96333,17 @@
       "name_pt": "Corujinha-do-mato",
       "confidence": 0.604,
       "azimute": 250.0,
+      "azimute_std": 0.0,
+      "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-30T03:40:16",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.403,
+      "azimute": 252.0,
       "azimute_std": 0.0,
       "quadrante": "O",
       "qualidade": "ok"
