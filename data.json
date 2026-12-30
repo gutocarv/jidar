@@ -5,33 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-30T03:15:02.148796",
+  "exported_at": "2026-12-30T03:30:02.300594",
   "hours": 48,
-  "total": 8763,
-  "ok": 8686,
+  "total": 8761,
+  "ok": 8684,
   "detections": [
-    {
-      "datetime": "2026-12-29T03:15:00",
-      "sci_name": "Troglodytes musculus",
-      "com_name": "Troglodytes musculus",
-      "name_pt": "Corruíra",
-      "confidence": 0.508,
-      "azimute": 181.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-29T03:15:57",
-      "sci_name": "Troglodytes musculus",
-      "com_name": "Troglodytes musculus",
-      "name_pt": "Corruíra",
-      "confidence": 0.465,
-      "azimute": 181.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-29T03:27:24",
       "sci_name": "Chloroceryle amazona",
