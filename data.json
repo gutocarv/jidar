@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-31T03:30:03.269868",
+  "exported_at": "2026-12-31T03:45:02.592949",
   "hours": 48,
-  "total": 9288,
-  "ok": 9218,
+  "total": 9289,
+  "ok": 9219,
   "detections": [
     {
       "datetime": "2026-12-30T03:40:16",
@@ -102176,6 +102176,17 @@
       "azimute": 166.0,
       "azimute_std": 0.0,
       "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T03:29:34",
+      "sci_name": "Basileuterus culicivorus",
+      "com_name": "Basileuterus culicivorus",
+      "name_pt": "Pula-pula",
+      "confidence": 0.494,
+      "azimute": 97.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
       "qualidade": "ok"
     }
   ]
