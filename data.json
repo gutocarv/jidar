@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-30T23:45:02.150964",
+  "exported_at": "2026-12-31T00:00:02.337945",
   "hours": 48,
-  "total": 9309,
-  "ok": 9240,
+  "total": 9312,
+  "ok": 9243,
   "detections": [
     {
       "datetime": "2026-12-30T00:00:04",
@@ -102407,6 +102407,39 @@
       "azimute": 183.0,
       "azimute_std": 0.0,
       "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-30T23:39:55",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.56,
+      "azimute": 179.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-30T23:41:55",
+      "sci_name": "Nyctidromus albicollis",
+      "com_name": "Nyctidromus albicollis",
+      "name_pt": "Bacurau",
+      "confidence": 0.599,
+      "azimute": 2.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-30T23:44:49",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.627,
+      "azimute": 2.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
       "qualidade": "ok"
     }
   ]
