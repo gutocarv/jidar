@@ -5,55 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-31T00:30:02.826375",
+  "exported_at": "2026-12-31T00:45:01.951046",
   "hours": 48,
-  "total": 9321,
-  "ok": 9252,
+  "total": 9320,
+  "ok": 9250,
   "detections": [
-    {
-      "datetime": "2026-12-30T00:32:04",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.483,
-      "azimute": 254.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T00:38:49",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.442,
-      "azimute": 166.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T00:38:55",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.468,
-      "azimute": 166.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T00:39:10",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.572,
-      "azimute": 166.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-30T00:41:37",
       "sci_name": "Strix virgata",
@@ -102540,6 +102496,39 @@
       "azimute_std": 0.0,
       "quadrante": "NE",
       "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T00:26:40",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.669,
+      "azimute": 37.0,
+      "azimute_std": 0.0,
+      "quadrante": "NE",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T00:26:46",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.41,
+      "azimute": 37.0,
+      "azimute_std": 0.0,
+      "quadrante": "NE",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T00:39:28",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.436,
+      "azimute": 83.2,
+      "azimute_std": 116.9,
+      "quadrante": "L",
+      "qualidade": "azimute_disperso"
     }
   ]
 }
