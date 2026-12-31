@@ -5,154 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-31T18:30:02.617112",
+  "exported_at": "2026-12-31T18:45:03.358023",
   "hours": 48,
-  "total": 10210,
-  "ok": 10029,
+  "total": 10204,
+  "ok": 10023,
   "detections": [
-    {
-      "datetime": "2026-12-30T18:27:58",
-      "sci_name": "Leptotila verreauxi",
-      "com_name": "Leptotila verreauxi",
-      "name_pt": "Juriti-pupu",
-      "confidence": 0.616,
-      "azimute": 88.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:34:37",
-      "sci_name": "Basileuterus culicivorus",
-      "com_name": "Basileuterus culicivorus",
-      "name_pt": "Pula-pula",
-      "confidence": 0.855,
-      "azimute": 74.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:35:49",
-      "sci_name": "Basileuterus culicivorus",
-      "com_name": "Basileuterus culicivorus",
-      "name_pt": "Pula-pula",
-      "confidence": 0.738,
-      "azimute": 74.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:35:55",
-      "sci_name": "Basileuterus culicivorus",
-      "com_name": "Basileuterus culicivorus",
-      "name_pt": "Pula-pula",
-      "confidence": 0.867,
-      "azimute": 74.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:36:04",
-      "sci_name": "Basileuterus culicivorus",
-      "com_name": "Basileuterus culicivorus",
-      "name_pt": "Pula-pula",
-      "confidence": 0.833,
-      "azimute": 74.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:36:34",
-      "sci_name": "Conopophaga lineata",
-      "com_name": "Conopophaga lineata",
-      "name_pt": "Chupa-dente",
-      "confidence": 0.913,
-      "azimute": 74.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:37:07",
-      "sci_name": "Conopophaga lineata",
-      "com_name": "Conopophaga lineata",
-      "name_pt": "Chupa-dente",
-      "confidence": 0.435,
-      "azimute": 180.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:37:28",
-      "sci_name": "Conopophaga lineata",
-      "com_name": "Conopophaga lineata",
-      "name_pt": "Chupa-dente",
-      "confidence": 0.809,
-      "azimute": 180.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:37:43",
-      "sci_name": "Conopophaga lineata",
-      "com_name": "Conopophaga lineata",
-      "name_pt": "Chupa-dente",
-      "confidence": 0.502,
-      "azimute": 179.8,
-      "azimute_std": 0.4,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:38:04",
-      "sci_name": "Conopophaga lineata",
-      "com_name": "Conopophaga lineata",
-      "name_pt": "Chupa-dente",
-      "confidence": 0.716,
-      "azimute": 8.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:38:25",
-      "sci_name": "Conopophaga lineata",
-      "com_name": "Conopophaga lineata",
-      "name_pt": "Chupa-dente",
-      "confidence": 0.821,
-      "azimute": 8.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:38:31",
-      "sci_name": "Conopophaga lineata",
-      "com_name": "Conopophaga lineata",
-      "name_pt": "Chupa-dente",
-      "confidence": 0.766,
-      "azimute": 8.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:39:13",
-      "sci_name": "Turdus rufiventris",
-      "com_name": "Turdus rufiventris",
-      "name_pt": "Sabiá-laranjeira",
-      "confidence": 0.845,
-      "azimute": 1.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-30T18:43:16",
       "sci_name": "Nyctidromus albicollis",
@@ -112318,6 +112175,83 @@
       "azimute": 217.0,
       "azimute_std": 0.0,
       "quadrante": "SO",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T18:38:38",
+      "sci_name": "Coereba flaveola",
+      "com_name": "Coereba flaveola",
+      "name_pt": "Cambacica",
+      "confidence": 0.825,
+      "azimute": 89.3,
+      "azimute_std": 0.5,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T18:38:44",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.59,
+      "azimute": 90.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T18:38:47",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.644,
+      "azimute": 90.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T18:38:56",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.766,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T18:38:59",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.717,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T18:39:11",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.716,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T18:39:14",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.884,
+      "azimute": 89.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
       "qualidade": "ok"
     }
   ]
