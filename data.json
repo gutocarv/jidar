@@ -5,44 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-31T04:15:02.581835",
+  "exported_at": "2026-12-31T04:30:02.916542",
   "hours": 48,
-  "total": 9287,
-  "ok": 9217,
+  "total": 9285,
+  "ok": 9215,
   "detections": [
-    {
-      "datetime": "2026-12-30T04:13:46",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.538,
-      "azimute": 6.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T04:14:43",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.554,
-      "azimute": 250.0,
-      "azimute_std": 0.0,
-      "quadrante": "O",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T04:19:01",
-      "sci_name": "Strix hylophila",
-      "com_name": "Strix hylophila",
-      "name_pt": "Coruja-listrada",
-      "confidence": 0.447,
-      "azimute": 2.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-30T04:30:46",
       "sci_name": "Megascops choliba",
@@ -102165,6 +102132,17 @@
       "azimute": 166.0,
       "azimute_std": 0.0,
       "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T04:20:43",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.489,
+      "azimute": 5.0,
+      "azimute_std": 0.0,
+      "quadrante": "N",
       "qualidade": "ok"
     }
   ]
