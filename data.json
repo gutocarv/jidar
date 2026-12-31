@@ -5,44 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-30T22:45:03.216194",
+  "exported_at": "2026-12-30T23:00:02.645616",
   "hours": 48,
   "total": 9290,
   "ok": 9222,
   "detections": [
-    {
-      "datetime": "2026-12-29T22:41:37",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.746,
-      "azimute": 1.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-29T22:42:49",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.428,
-      "azimute": 2.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-29T22:54:43",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.476,
-      "azimute": 89.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-29T23:31:43",
       "sci_name": "Strix virgata",
@@ -102198,6 +102165,39 @@
       "azimute": 166.0,
       "azimute_std": 0.0,
       "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-30T22:40:49",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.555,
+      "azimute": 71.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-30T22:52:04",
+      "sci_name": "Nyctibius griseus",
+      "com_name": "Nyctibius griseus",
+      "name_pt": "Urutau",
+      "confidence": 0.422,
+      "azimute": 64.0,
+      "azimute_std": 0.0,
+      "quadrante": "NE",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-30T22:52:52",
+      "sci_name": "Boana faber",
+      "com_name": "Boana faber",
+      "name_pt": "Blacksmith Tree Frog",
+      "confidence": 0.443,
+      "azimute": 72.8,
+      "azimute_std": 0.4,
+      "quadrante": "L",
       "qualidade": "ok"
     }
   ]
