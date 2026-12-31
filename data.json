@@ -5,44 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-31T04:30:02.916542",
+  "exported_at": "2026-12-31T04:45:02.283745",
   "hours": 48,
-  "total": 9285,
-  "ok": 9215,
+  "total": 9283,
+  "ok": 9213,
   "detections": [
-    {
-      "datetime": "2026-12-30T04:30:46",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.431,
-      "azimute": 7.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T04:31:10",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.41,
-      "azimute": 7.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T04:37:40",
-      "sci_name": "Vireo chivi",
-      "com_name": "Vireo chivi",
-      "name_pt": "Juruviara",
-      "confidence": 0.49,
-      "azimute": 87.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-30T04:40:28",
       "sci_name": "Lurocalis semitorquatus",
@@ -102143,6 +102110,17 @@
       "azimute": 5.0,
       "azimute_std": 0.0,
       "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T04:30:52",
+      "sci_name": "Myiarchus ferox",
+      "com_name": "Myiarchus ferox",
+      "name_pt": "Maria-cavaleira",
+      "confidence": 0.442,
+      "azimute": 163.8,
+      "azimute_std": 0.4,
+      "quadrante": "S",
       "qualidade": "ok"
     }
   ]
