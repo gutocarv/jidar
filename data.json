@@ -5,55 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-31T18:45:03.358023",
+  "exported_at": "2026-12-31T19:00:02.911381",
   "hours": 48,
-  "total": 10204,
-  "ok": 10023,
+  "total": 10203,
+  "ok": 10022,
   "detections": [
-    {
-      "datetime": "2026-12-30T18:43:16",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.417,
-      "azimute": 359.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:44:52",
-      "sci_name": "Thamnophilus caerulescens",
-      "com_name": "Thamnophilus caerulescens",
-      "name_pt": "Choca-da-mata",
-      "confidence": 0.516,
-      "azimute": 1.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:45:22",
-      "sci_name": "Thamnophilus caerulescens",
-      "com_name": "Thamnophilus caerulescens",
-      "name_pt": "Choca-da-mata",
-      "confidence": 0.442,
-      "azimute": 1.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T18:46:31",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.469,
-      "azimute": 1.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-30T18:55:28",
       "sci_name": "Pyriglena leucoptera",
@@ -112252,6 +112208,39 @@
       "azimute": 89.0,
       "azimute_std": 0.0,
       "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T18:40:26",
+      "sci_name": "Micrastur semitorquatus",
+      "com_name": "Micrastur semitorquatus",
+      "name_pt": "Falcão-relógio",
+      "confidence": 0.549,
+      "azimute": 99.6,
+      "azimute_std": 28.2,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T18:44:26",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.468,
+      "azimute": 166.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T18:49:35",
+      "sci_name": "Turdus rufiventris",
+      "com_name": "Turdus rufiventris",
+      "name_pt": "Sabiá-laranjeira",
+      "confidence": 0.477,
+      "azimute": 166.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
       "qualidade": "ok"
     }
   ]
