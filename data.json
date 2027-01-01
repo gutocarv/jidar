@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2027-01-01T04:00:02.848798",
+  "exported_at": "2027-01-01T04:15:02.382263",
   "hours": 48,
-  "total": 10118,
-  "ok": 9942,
+  "total": 10120,
+  "ok": 9944,
   "detections": [
     {
       "datetime": "2026-12-31T04:20:43",
@@ -111306,6 +111306,28 @@
       "azimute": 250.0,
       "azimute_std": 0.0,
       "quadrante": "O",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2027-01-01T04:01:29",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.599,
+      "azimute": 180.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2027-01-01T04:01:38",
+      "sci_name": "Lurocalis semitorquatus",
+      "com_name": "Lurocalis semitorquatus",
+      "name_pt": "Tuju",
+      "confidence": 0.479,
+      "azimute": 180.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
       "qualidade": "ok"
     }
   ]
