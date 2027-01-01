@@ -5,10 +5,10 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2027-01-01T01:45:02.735501",
+  "exported_at": "2027-01-01T02:00:02.944304",
   "hours": 48,
-  "total": 10120,
-  "ok": 9944,
+  "total": 10122,
+  "ok": 9946,
   "detections": [
     {
       "datetime": "2026-12-31T02:09:43",
@@ -111328,6 +111328,28 @@
       "azimute": 90.0,
       "azimute_std": 0.0,
       "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2027-01-01T01:49:35",
+      "sci_name": "Pulsatrix koeniswaldiana",
+      "com_name": "Pulsatrix koeniswaldiana",
+      "name_pt": "Murucututu-de-barriga-amarela",
+      "confidence": 0.541,
+      "azimute": 9.3,
+      "azimute_std": 12.5,
+      "quadrante": "N",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2027-01-01T01:52:50",
+      "sci_name": "Megascops choliba",
+      "com_name": "Megascops choliba",
+      "name_pt": "Corujinha-do-mato",
+      "confidence": 0.501,
+      "azimute": 37.0,
+      "azimute_std": 0.0,
+      "quadrante": "NE",
       "qualidade": "ok"
     }
   ]
