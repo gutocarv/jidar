@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2027-01-01T04:30:02.746478",
+  "exported_at": "2027-01-01T04:45:02.089932",
   "hours": 48,
-  "total": 10120,
-  "ok": 9944,
+  "total": 10121,
+  "ok": 9945,
   "detections": [
-    {
-      "datetime": "2026-12-31T04:30:52",
-      "sci_name": "Myiarchus ferox",
-      "com_name": "Myiarchus ferox",
-      "name_pt": "Maria-cavaleira",
-      "confidence": 0.442,
-      "azimute": 163.8,
-      "azimute_std": 0.4,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-31T04:42:37",
       "sci_name": "Micrastur semitorquatus",
@@ -111325,6 +111314,28 @@
       "com_name": "Leptotila verreauxi",
       "name_pt": "Juriti-pupu",
       "confidence": 0.485,
+      "azimute": 166.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2027-01-01T04:33:29",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.437,
+      "azimute": 166.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2027-01-01T04:37:02",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.411,
       "azimute": 166.0,
       "azimute_std": 0.0,
       "quadrante": "S",
