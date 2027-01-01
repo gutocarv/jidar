@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-31T21:15:02.511267",
+  "exported_at": "2026-12-31T21:30:02.687310",
   "hours": 48,
   "total": 10168,
   "ok": 9991,
   "detections": [
-    {
-      "datetime": "2026-12-30T21:10:55",
-      "sci_name": "Nyctibius griseus",
-      "com_name": "Nyctibius griseus",
-      "name_pt": "Urutau",
-      "confidence": 0.446,
-      "azimute": 179.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-30T21:28:34",
       "sci_name": "Strix virgata",
@@ -111856,6 +111845,17 @@
       "azimute": 127.0,
       "azimute_std": 39.6,
       "quadrante": "SE",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T21:11:02",
+      "sci_name": "Pulsatrix koeniswaldiana",
+      "com_name": "Pulsatrix koeniswaldiana",
+      "name_pt": "Murucututu-de-barriga-amarela",
+      "confidence": 0.403,
+      "azimute": 232.8,
+      "azimute_std": 28.4,
+      "quadrante": "SO",
       "qualidade": "ok"
     }
   ]
