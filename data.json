@@ -5,22 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2027-01-01T04:15:02.382263",
+  "exported_at": "2027-01-01T04:30:02.746478",
   "hours": 48,
   "total": 10120,
   "ok": 9944,
   "detections": [
-    {
-      "datetime": "2026-12-31T04:20:43",
-      "sci_name": "Megascops choliba",
-      "com_name": "Megascops choliba",
-      "name_pt": "Corujinha-do-mato",
-      "confidence": 0.489,
-      "azimute": 5.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-31T04:30:52",
       "sci_name": "Myiarchus ferox",
@@ -111326,6 +111315,17 @@
       "name_pt": "Tuju",
       "confidence": 0.479,
       "azimute": 180.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2027-01-01T04:10:32",
+      "sci_name": "Leptotila verreauxi",
+      "com_name": "Leptotila verreauxi",
+      "name_pt": "Juriti-pupu",
+      "confidence": 0.485,
+      "azimute": 166.0,
       "azimute_std": 0.0,
       "quadrante": "S",
       "qualidade": "ok"
