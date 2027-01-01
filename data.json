@@ -5,55 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-31T22:45:02.722306",
+  "exported_at": "2026-12-31T23:00:03.517681",
   "hours": 48,
-  "total": 10163,
-  "ok": 9986,
+  "total": 10162,
+  "ok": 9985,
   "detections": [
-    {
-      "datetime": "2026-12-30T22:40:49",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.555,
-      "azimute": 71.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T22:52:04",
-      "sci_name": "Nyctibius griseus",
-      "com_name": "Nyctibius griseus",
-      "name_pt": "Urutau",
-      "confidence": 0.422,
-      "azimute": 64.0,
-      "azimute_std": 0.0,
-      "quadrante": "NE",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T22:52:52",
-      "sci_name": "Boana faber",
-      "com_name": "Boana faber",
-      "name_pt": "Blacksmith Tree Frog",
-      "confidence": 0.443,
-      "azimute": 72.8,
-      "azimute_std": 0.4,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T22:54:43",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.599,
-      "azimute": 178.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-30T22:55:28",
       "sci_name": "Strix virgata",
@@ -111801,6 +111757,39 @@
       "azimute": 88.0,
       "azimute_std": 0.0,
       "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T22:44:20",
+      "sci_name": "Leptotila rufaxilla",
+      "com_name": "Leptotila rufaxilla",
+      "name_pt": "Juriti-de-testa-branca",
+      "confidence": 0.601,
+      "azimute": 217.0,
+      "azimute_std": 0.0,
+      "quadrante": "SO",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T22:47:47",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.598,
+      "azimute": 88.0,
+      "azimute_std": 0.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T22:51:59",
+      "sci_name": "Pulsatrix koeniswaldiana",
+      "com_name": "Pulsatrix koeniswaldiana",
+      "name_pt": "Murucututu-de-barriga-amarela",
+      "confidence": 0.503,
+      "azimute": 217.0,
+      "azimute_std": 0.0,
+      "quadrante": "SO",
       "qualidade": "ok"
     }
   ]
