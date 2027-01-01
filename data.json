@@ -5,77 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2027-01-01T00:45:02.667837",
+  "exported_at": "2027-01-01T01:00:02.664035",
   "hours": 48,
-  "total": 10126,
-  "ok": 9951,
+  "total": 10125,
+  "ok": 9949,
   "detections": [
-    {
-      "datetime": "2026-12-31T00:43:34",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.555,
-      "azimute": 0.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-31T00:43:49",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.661,
-      "azimute": 0.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-31T00:47:10",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.583,
-      "azimute": 359.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-31T00:49:31",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.446,
-      "azimute": 359.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-31T00:51:34",
-      "sci_name": "Nyctidromus albicollis",
-      "com_name": "Nyctidromus albicollis",
-      "name_pt": "Bacurau",
-      "confidence": 0.457,
-      "azimute": 359.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-31T00:53:13",
-      "sci_name": "Pulsatrix koeniswaldiana",
-      "com_name": "Pulsatrix koeniswaldiana",
-      "name_pt": "Murucututu-de-barriga-amarela",
-      "confidence": 0.472,
-      "azimute": 359.0,
-      "azimute_std": 0.0,
-      "quadrante": "N",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-31T01:19:16",
       "sci_name": "Strix virgata",
@@ -111395,6 +111329,61 @@
       "azimute_std": 25.6,
       "quadrante": "L",
       "qualidade": "ok"
+    },
+    {
+      "datetime": "2027-01-01T00:39:47",
+      "sci_name": "Pulsatrix koeniswaldiana",
+      "com_name": "Pulsatrix koeniswaldiana",
+      "name_pt": "Murucututu-de-barriga-amarela",
+      "confidence": 0.54,
+      "azimute": 91.0,
+      "azimute_std": 1.0,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2027-01-01T00:40:02",
+      "sci_name": "Pulsatrix koeniswaldiana",
+      "com_name": "Pulsatrix koeniswaldiana",
+      "name_pt": "Murucututu-de-barriga-amarela",
+      "confidence": 0.583,
+      "azimute": 98.0,
+      "azimute_std": 3.4,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2027-01-01T00:40:29",
+      "sci_name": "Pulsatrix koeniswaldiana",
+      "com_name": "Pulsatrix koeniswaldiana",
+      "name_pt": "Murucututu-de-barriga-amarela",
+      "confidence": 0.615,
+      "azimute": 92.5,
+      "azimute_std": 3.3,
+      "quadrante": "L",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2027-01-01T00:42:29",
+      "sci_name": "Pulsatrix koeniswaldiana",
+      "com_name": "Pulsatrix koeniswaldiana",
+      "name_pt": "Murucututu-de-barriga-amarela",
+      "confidence": 0.973,
+      "azimute": 166.0,
+      "azimute_std": 0.0,
+      "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2027-01-01T00:44:32",
+      "sci_name": "Strix virgata",
+      "com_name": "Strix virgata",
+      "name_pt": "Coruja-do-mato",
+      "confidence": 0.528,
+      "azimute": 149.9,
+      "azimute_std": 53.4,
+      "quadrante": "SE",
+      "qualidade": "azimute_disperso"
     }
   ]
 }
