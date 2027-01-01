@@ -5,55 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2026-12-31T22:00:02.114274",
+  "exported_at": "2026-12-31T22:15:02.954627",
   "hours": 48,
-  "total": 10166,
-  "ok": 9989,
+  "total": 10163,
+  "ok": 9986,
   "detections": [
-    {
-      "datetime": "2026-12-30T21:56:31",
-      "sci_name": "Boana faber",
-      "com_name": "Boana faber",
-      "name_pt": "Blacksmith Tree Frog",
-      "confidence": 0.641,
-      "azimute": 68.3,
-      "azimute_std": 1.8,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T22:01:16",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.529,
-      "azimute": 182.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T22:03:19",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.449,
-      "azimute": 181.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-30T22:03:31",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.725,
-      "azimute": 181.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-30T22:16:31",
       "sci_name": "Strix virgata",
@@ -111834,6 +111790,17 @@
       "azimute": 166.0,
       "azimute_std": 0.0,
       "quadrante": "S",
+      "qualidade": "ok"
+    },
+    {
+      "datetime": "2026-12-31T22:02:08",
+      "sci_name": "Nyctidromus albicollis",
+      "com_name": "Nyctidromus albicollis",
+      "name_pt": "Bacurau",
+      "confidence": 0.427,
+      "azimute": 217.0,
+      "azimute_std": 0.0,
+      "quadrante": "SO",
       "qualidade": "ok"
     }
   ]
