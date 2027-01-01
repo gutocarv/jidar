@@ -5,33 +5,11 @@
     "height_m": 9,
     "axis": "NS"
   },
-  "exported_at": "2027-01-01T02:30:03.033556",
+  "exported_at": "2027-01-01T02:45:03.911128",
   "hours": 48,
-  "total": 10122,
-  "ok": 9946,
+  "total": 10120,
+  "ok": 9944,
   "detections": [
-    {
-      "datetime": "2026-12-31T02:37:25",
-      "sci_name": "Penelope superciliaris",
-      "com_name": "Penelope superciliaris",
-      "name_pt": "Jacupemba",
-      "confidence": 0.464,
-      "azimute": 88.0,
-      "azimute_std": 0.0,
-      "quadrante": "L",
-      "qualidade": "ok"
-    },
-    {
-      "datetime": "2026-12-31T02:39:22",
-      "sci_name": "Strix virgata",
-      "com_name": "Strix virgata",
-      "name_pt": "Coruja-do-mato",
-      "confidence": 0.454,
-      "azimute": 166.0,
-      "azimute_std": 0.0,
-      "quadrante": "S",
-      "qualidade": "ok"
-    },
     {
       "datetime": "2026-12-31T02:40:31",
       "sci_name": "Strix virgata",
